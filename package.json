@@ -1,0 +1,20 @@
+{
+  "name": "roda-de-bobo-aula",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Roda de Bobo, edição sala de aula: minigames de auditório para a turma jogar online, com painel do professor",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "importar": "node tools/importar-office-playground.mjs ../office-playground"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.3"
+  }
+}

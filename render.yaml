@@ -1,0 +1,14 @@
+# Blueprint do Render: New + → Blueprint → escolha este repositório.
+services:
+  - type: web
+    name: roda-de-bobo-aula
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/saude
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

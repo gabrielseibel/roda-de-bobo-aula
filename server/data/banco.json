@@ -1,0 +1,5901 @@
+{
+ "geradoEm": "2026-11-30",
+ "fonte": "office-playground",
+ "mcq": [
+  {
+   "id": "w-fund-1",
+   "tema": "word",
+   "d": 1,
+   "q": "Para que serve o Microsoft Word?",
+   "o": [
+    "Criar planilhas e cálculos",
+    "Criar e editar documentos de texto",
+    "Criar apresentações de slides",
+    "Editar fotos"
+   ],
+   "a": 1,
+   "exp": "O Word é um processador de texto: serve para escrever, formatar e organizar documentos."
+  },
+  {
+   "id": "w-fund-3",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual atalho cria um novo documento em branco?",
+   "o": [
+    "Ctrl + O",
+    "Ctrl + A",
+    "Ctrl + B",
+    "Ctrl + P"
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365 em português), Ctrl + O cria um documento novo e vazio."
+  },
+  {
+   "id": "w-fund-4",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual atalho abre um documento existente?",
+   "o": [
+    "Ctrl + A",
+    "Ctrl + O",
+    "Ctrl + N",
+    "Ctrl + F"
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365 em português), Ctrl + A abre a janela para escolher um arquivo salvo."
+  },
+  {
+   "id": "w-fund-5",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual atalho salva o documento atual?",
+   "o": [
+    "Ctrl + P",
+    "Ctrl + B",
+    "Ctrl + G",
+    "Ctrl + D"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365 em português), Ctrl + B salva o arquivo — o hábito mais importante de todos!"
+  },
+  {
+   "id": "w-fund-6",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual atalho centraliza o texto selecionado?",
+   "o": [
+    "Ctrl + E",
+    "Ctrl + Q",
+    "Ctrl + R",
+    "Ctrl + T"
+   ],
+   "a": 0,
+   "exp": "Ctrl + E centraliza o texto. Ctrl + Q alinha à esquerda e Ctrl + R alinha à direita."
+  },
+  {
+   "id": "w-fund-7",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: copiar o texto selecionado?",
+   "o": [
+    "Ctrl + X",
+    "Ctrl + F",
+    "Ctrl + S",
+    "Ctrl + C"
+   ],
+   "a": 3,
+   "exp": "Ctrl + C copia a seleção para a área de transferência."
+  },
+  {
+   "id": "w-fund-8",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: colar o que foi copiado?",
+   "o": [
+    "Ctrl + 0",
+    "Ctrl + S",
+    "Ctrl + Y",
+    "Ctrl + V"
+   ],
+   "a": 3,
+   "exp": "Ctrl + V cola o último conteúdo copiado ou recortado."
+  },
+  {
+   "id": "w-fund-9",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual atalho serve para: recortar o texto selecionado?",
+   "o": [
+    "Ctrl + S",
+    "Ctrl + Y",
+    "Ctrl + 0",
+    "Ctrl + X"
+   ],
+   "a": 3,
+   "exp": "Ctrl + X copia e apaga a seleção ao mesmo tempo."
+  },
+  {
+   "id": "w-fund-10",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: desfazer a última ação?",
+   "o": [
+    "Ctrl + V",
+    "Ctrl + F",
+    "Ctrl + A",
+    "Ctrl + Z"
+   ],
+   "a": 3,
+   "exp": "Ctrl + Z desfaz passo a passo — o melhor amigo de quem erra."
+  },
+  {
+   "id": "w-fund-11",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual atalho serve para: refazer uma ação que você desfez?",
+   "o": [
+    "Ctrl + Z",
+    "Ctrl + V",
+    "Ctrl + E",
+    "Ctrl + Y"
+   ],
+   "a": 3,
+   "exp": "Ctrl + Y refaz o que foi desfeito por engano."
+  },
+  {
+   "id": "w-fmt-1",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual destes efeitos deixa o texto mais 'grosso' e destacado?",
+   "o": [
+    "Itálico",
+    "Negrito",
+    "Sublinhado",
+    "Tachado"
+   ],
+   "a": 1,
+   "exp": "O Negrito (B de 'Bold') aumenta a espessura das letras para destacar."
+  },
+  {
+   "id": "w-fmt-2",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual atalho deixa o texto selecionado em negrito?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + N",
+    "Ctrl + I",
+    "Ctrl + S"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365 em português), Ctrl + N ativa e desativa o negrito. Ctrl + B é o atalho de salvar."
+  },
+  {
+   "id": "w-fmt-3",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: deixar o texto selecionado em itálico?",
+   "o": [
+    "Ctrl + Z",
+    "Ctrl + S",
+    "Ctrl + 0",
+    "Ctrl + I"
+   ],
+   "a": 3,
+   "exp": "Ctrl + I inclina o texto — ótimo para termos estrangeiros e ênfases."
+  },
+  {
+   "id": "w-fmt-4",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: no word: sublinhar o texto selecionado?",
+   "o": [
+    "Ctrl + X",
+    "Ctrl + V",
+    "Ctrl + Home",
+    "Ctrl + S"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365 em português), Ctrl + S adiciona uma linha embaixo do texto."
+  },
+  {
+   "id": "w-fmt-5",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual tamanho de fonte é mais comum para o corpo de um texto?",
+   "o": [
+    "8",
+    "12",
+    "60",
+    "96"
+   ],
+   "a": 1,
+   "exp": "12pt é um tamanho confortável para leitura no corpo do texto; tamanhos grandes ficam para títulos."
+  },
+  {
+   "id": "w-fmt-6",
+   "tema": "word",
+   "d": 2,
+   "q": "Você quer destacar o título de um trabalho. Qual combinação funciona melhor?",
+   "o": [
+    "Fonte pequena e cinza claro",
+    "Negrito + tamanho maior que o texto",
+    "Itálico + sublinhado tracejado",
+    "Fundo preto com texto preto"
+   ],
+   "a": 1,
+   "exp": "Negrito e um tamanho maior criam contraste e mostram imediatamente que é o título."
+  },
+  {
+   "id": "w-fmt-7",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual alinhamento é o mais indicado para um título?",
+   "o": [
+    "Justificado",
+    "Centralizado",
+    "Só à esquerda",
+    "Só à direita"
+   ],
+   "a": 1,
+   "exp": "Títulos centralizados ganham destaque visual e equilíbrio na página."
+  },
+  {
+   "id": "w-fmt-8",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual alinhamento é o mais indicado para parágrafos longos de um relatório?",
+   "o": [
+    "Centralizado",
+    "Justificado",
+    "Só à direita",
+    "Nenhum"
+   ],
+   "a": 1,
+   "exp": "O texto justificado alinha as bordas esquerda e direita, dando aparência organizada a parágrafos longos."
+  },
+  {
+   "id": "w-fmt-10",
+   "tema": "word",
+   "d": 1,
+   "q": "Para criar uma lista com bolinhas (•), você usa:",
+   "o": [
+    "Numeração",
+    "Marcadores",
+    "Tabela",
+    "Nota de rodapé"
+   ],
+   "a": 1,
+   "exp": "Marcadores criam listas com símbolos (bolinhas, traços etc.), sem uma ordem numérica."
+  },
+  {
+   "id": "w-fmt-11",
+   "tema": "word",
+   "d": 1,
+   "q": "Para criar uma lista em ordem (1, 2, 3…), você usa:",
+   "o": [
+    "Marcadores",
+    "Numeração",
+    "Tabulação",
+    "Régua"
+   ],
+   "a": 1,
+   "exp": "A Numeração organiza itens em sequência, ótima para passos ou rankings."
+  },
+  {
+   "id": "w-fmt-12",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual destas combinações tem MENOS contraste sobre um fundo branco?",
+   "o": [
+    "Texto preto",
+    "Texto amarelo claro",
+    "Texto azul escuro",
+    "Texto vermelho"
+   ],
+   "a": 1,
+   "exp": "Amarelo claro sobre branco quase não aparece — péssimo para leitura."
+  },
+  {
+   "id": "w-org-1",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual elemento aparece no topo de cada página, geralmente repetido?",
+   "o": [
+    "Rodapé",
+    "Cabeçalho",
+    "Marcador",
+    "Nota"
+   ],
+   "a": 1,
+   "exp": "O Cabeçalho fica no topo da página e costuma repetir título, logo ou número da página."
+  },
+  {
+   "id": "w-org-2",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual elemento aparece na parte de baixo de cada página?",
+   "o": [
+    "Cabeçalho",
+    "Rodapé",
+    "Título",
+    "Sumário"
+   ],
+   "a": 1,
+   "exp": "O Rodapé fica na parte inferior — ótimo para numeração de páginas."
+  },
+  {
+   "id": "w-org-3",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual é a função de Títulos e Subtítulos em um documento?",
+   "o": [
+    "Só deixar bonito, sem função real",
+    "Organizar o conteúdo em uma hierarquia",
+    "Aumentar o número de páginas",
+    "Substituir a introdução"
+   ],
+   "a": 1,
+   "exp": "Títulos e subtítulos organizam as ideias e ainda permitem gerar sumários automáticos."
+  },
+  {
+   "id": "w-org-4",
+   "tema": "word",
+   "d": 1,
+   "q": "Para exibir dados em linhas e colunas dentro de um documento, você insere uma:",
+   "o": [
+    "Tabela",
+    "Lista",
+    "Nota",
+    "Margem"
+   ],
+   "a": 0,
+   "exp": "Tabelas organizam dados em grade — ótimas para comparações dentro de um texto."
+  },
+  {
+   "id": "w-sit-1",
+   "tema": "word",
+   "d": 1,
+   "q": "Você está montando um currículo. Qual destes elementos NÃO costuma faltar?",
+   "o": [
+    "Um gráfico de vendas",
+    "Seus dados de contato",
+    "Uma fórmula de soma",
+    "Uma transição de slide"
+   ],
+   "a": 1,
+   "exp": "Nome, contato, experiências e formação são a base de qualquer currículo."
+  },
+  {
+   "id": "w-sit-2",
+   "tema": "word",
+   "d": 2,
+   "q": "Ao criar um convite de aniversário, qual formatação ajuda mais?",
+   "o": [
+    "Texto justificado em fonte 10",
+    "Título grande, centralizado e colorido",
+    "Tudo em maiúsculas e itálico junto",
+    "Fonte única, preto e branco, sem destaque"
+   ],
+   "a": 1,
+   "exp": "Convites pedem impacto visual: título grande e chamativo comunica a festa de longe."
+  },
+  {
+   "id": "w-sit-3",
+   "tema": "word",
+   "d": 1,
+   "q": "Para escrever uma carta formal, o tom da linguagem deve ser:",
+   "o": [
+    "Informal e com gírias",
+    "Formal e claro",
+    "Só emojis",
+    "Só listas soltas"
+   ],
+   "a": 1,
+   "exp": "Documentos formais pedem linguagem clara, educada e sem gírias."
+  },
+  {
+   "id": "w-sit-4",
+   "tema": "word",
+   "d": 2,
+   "q": "Você está formatando um comunicado da escola. O que ajuda a chamar atenção para a data do evento?",
+   "o": [
+    "Deixar do mesmo tamanho do resto do texto",
+    "Destacar em negrito ou em cor diferente",
+    "Escrever em fonte minúscula",
+    "Colocar no rodapé em cinza claro"
+   ],
+   "a": 1,
+   "exp": "Destacar visualmente a informação mais importante evita que ela passe despercebida."
+  },
+  {
+   "id": "w-sit-5",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual destes é um exemplo de documento profissional bem-feito?",
+   "o": [
+    "Um bilhete rabiscado sem formatação",
+    "Um relatório com título, seções e formatação consistente",
+    "Um texto corrido sem nenhum destaque",
+    "Uma lista solta de palavras soltas"
+   ],
+   "a": 1,
+   "exp": "Organização e consistência visual são o que diferencia um documento profissional."
+  },
+  {
+   "id": "w-fund-12",
+   "tema": "word",
+   "d": 3,
+   "q": "Você fechou o Word sem salvar depois de escrever várias páginas. Qual recurso pode recuperar parte do trabalho?",
+   "o": [
+    "Recuperação automática de documentos (AutoRecuperação)",
+    "Não há como recuperar nada",
+    "O botão Desfazer, mesmo com o programa fechado",
+    "A Lixeira do Windows"
+   ],
+   "a": 0,
+   "exp": "O Word salva versões temporárias periodicamente; ao reabrir, ele costuma oferecer a recuperação automática do último estado salvo."
+  },
+  {
+   "id": "w-fmt-13",
+   "tema": "word",
+   "d": 3,
+   "q": "Um documento precisa de números de página diferentes para o sumário (romanos: i, ii, iii) e para o conteúdo (arábicos: 1, 2, 3). Qual recurso torna isso possível?",
+   "o": [
+    "Quebra de seção",
+    "Quebra de página simples",
+    "Marcadores",
+    "Zoom da página"
+   ],
+   "a": 0,
+   "exp": "Quebras de seção dividem o documento em partes independentes, cada uma podendo ter sua própria numeração e formatação de página."
+  },
+  {
+   "id": "w-fmt-14",
+   "tema": "word",
+   "d": 3,
+   "q": "Você quer que um título apareça automaticamente no Sumário do documento. O que precisa fazer primeiro?",
+   "o": [
+    "Aplicar um Estilo de Título (Título 1, Título 2...) ao texto",
+    "Deixar o texto em maiúsculas",
+    "Aumentar o tamanho da fonte para 30",
+    "Sublinhar o texto"
+   ],
+   "a": 0,
+   "exp": "O Sumário automático é gerado a partir dos Estilos de Título aplicados ao texto, não apenas da aparência visual."
+  },
+  {
+   "id": "w-fmt-15",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual ferramenta copia a formatação de um trecho de texto para aplicar em outro, sem copiar o conteúdo?",
+   "o": [
+    "Pincel de formatação",
+    "Recortar",
+    "Localizar e substituir",
+    "Verificador ortográfico"
+   ],
+   "a": 0,
+   "exp": "O Pincel de Formatação ('Format Painter') copia só o estilo (fonte, cor, tamanho) de um trecho para outro."
+  },
+  {
+   "id": "w-org-7",
+   "tema": "word",
+   "d": 3,
+   "q": "Em um documento longo com vários capítulos, qual é a forma mais eficiente de navegar rapidamente entre eles?",
+   "o": [
+    "Usar o Painel de Navegação com os títulos do documento",
+    "Rolar a página manualmente até encontrar",
+    "Usar Ctrl + F e digitar o número do capítulo",
+    "Imprimir o documento inteiro"
+   ],
+   "a": 0,
+   "exp": "O Painel de Navegação (Exibir > Painel de Navegação) lista os títulos do documento e permite pular direto para qualquer seção."
+  },
+  {
+   "id": "w-sit-6",
+   "tema": "word",
+   "d": 2,
+   "q": "Você está formatando um currículo e quer que nome e cargo apareçam lado a lado, alinhados em colunas diferentes. Qual recurso ajuda mais?",
+   "o": [
+    "Uma tabela sem bordas visíveis",
+    "Apenas espaços em branco",
+    "Texto centralizado",
+    "Marcadores"
+   ],
+   "a": 0,
+   "exp": "Tabelas (com bordas ocultas) são a forma mais confiável de alinhar informações em colunas em um currículo."
+  },
+  {
+   "id": "w-sit-7",
+   "tema": "word",
+   "d": 2,
+   "q": "Você vai enviar o mesmo comunicado para 30 famílias, cada uma com um nome diferente no início. Qual recurso do Word automatiza isso?",
+   "o": [
+    "Mala direta (Mesclagem de correspondência)",
+    "Copiar e colar 30 vezes",
+    "Marcadores",
+    "Hyperlink"
+   ],
+   "a": 0,
+   "exp": "A Mala Direta combina um modelo de documento com uma lista de dados (como nomes) para gerar várias versões personalizadas automaticamente."
+  },
+  {
+   "id": "w-atalho-1",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual atalho serve para: ir para o início do documento?",
+   "o": [
+    "Ctrl + V",
+    "Ctrl + Z",
+    "Ctrl + R",
+    "Ctrl + Home"
+   ],
+   "a": 3,
+   "exp": "Ctrl + Home leva o cursor direto para o começo do documento."
+  },
+  {
+   "id": "w-atalho-2",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual atalho serve para: ir para o final do documento?",
+   "o": [
+    "Delete",
+    "Ctrl + M",
+    "Ctrl + B",
+    "Ctrl + End"
+   ],
+   "a": 3,
+   "exp": "Ctrl + End leva o cursor direto para o fim do documento."
+  },
+  {
+   "id": "w-atalho-3",
+   "tema": "word",
+   "d": 3,
+   "q": "Qual atalho copia apenas a formatação de um texto selecionado (sem abrir nenhum menu)?",
+   "o": [
+    "Ctrl + Shift + C",
+    "Ctrl + Shift + V",
+    "Ctrl + Alt + C",
+    "Ctrl + F"
+   ],
+   "a": 0,
+   "exp": "Ctrl + Shift + C copia a formatação; Ctrl + Shift + V cola essa formatação em outro trecho."
+  },
+  {
+   "id": "e-fund-1",
+   "tema": "excel",
+   "d": 1,
+   "q": "Como se chama o cruzamento de uma linha com uma coluna no Excel?",
+   "o": [
+    "Tabela",
+    "Célula",
+    "Aba",
+    "Fórmula"
+   ],
+   "a": 1,
+   "exp": "Cada quadradinho da planilha, onde linha e coluna se cruzam, é uma célula."
+  },
+  {
+   "id": "e-fund-2",
+   "tema": "excel",
+   "d": 1,
+   "q": "As colunas do Excel são identificadas por:",
+   "o": [
+    "Números",
+    "Letras",
+    "Símbolos",
+    "Cores"
+   ],
+   "a": 1,
+   "exp": "Colunas usam letras (A, B, C…); linhas usam números."
+  },
+  {
+   "id": "e-fund-3",
+   "tema": "excel",
+   "d": 1,
+   "q": "As linhas do Excel são identificadas por:",
+   "o": [
+    "Letras",
+    "Números",
+    "Símbolos",
+    "Nomes"
+   ],
+   "a": 1,
+   "exp": "Linhas usam números (1, 2, 3…); colunas usam letras."
+  },
+  {
+   "id": "e-fund-4",
+   "tema": "excel",
+   "d": 1,
+   "q": "Um arquivo do Excel é chamado de:",
+   "o": [
+    "Documento",
+    "Apresentação",
+    "Pasta de trabalho",
+    "Rascunho"
+   ],
+   "a": 2,
+   "exp": "No Excel, cada arquivo é uma 'pasta de trabalho' que pode ter várias planilhas dentro."
+  },
+  {
+   "id": "e-fund-5",
+   "tema": "excel",
+   "d": 2,
+   "q": "O que representa um intervalo como A1:A10?",
+   "o": [
+    "Uma única célula",
+    "Um conjunto de células entre A1 e A10",
+    "Um gráfico",
+    "Uma cor de fundo"
+   ],
+   "a": 1,
+   "exp": "O símbolo ':' indica um intervalo — todas as células entre o início e o fim."
+  },
+  {
+   "id": "e-form-1",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual função soma os valores de um intervalo?",
+   "o": [
+    "=MÉDIA()",
+    "=SOMA()",
+    "=MÁXIMO()",
+    "=CONT.NÚM()"
+   ],
+   "a": 1,
+   "exp": "=SOMA(intervalo) adiciona todos os valores do intervalo indicado."
+  },
+  {
+   "id": "e-form-2",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual função calcula a média de um intervalo?",
+   "o": [
+    "=SOMA()",
+    "=MÉDIA()",
+    "=MÍNIMO()",
+    "=CONT.NÚM()"
+   ],
+   "a": 1,
+   "exp": "=MÉDIA(intervalo) soma os valores e divide pela quantidade de números."
+  },
+  {
+   "id": "e-form-3",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual função retorna o MAIOR valor de um intervalo?",
+   "o": [
+    "=MÍNIMO()",
+    "=MÁXIMO()",
+    "=MÉDIA()",
+    "=SOMA()"
+   ],
+   "a": 1,
+   "exp": "=MÁXIMO(intervalo) mostra o maior número encontrado."
+  },
+  {
+   "id": "e-form-4",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual função retorna o MENOR valor de um intervalo?",
+   "o": [
+    "=MÁXIMO()",
+    "=MÍNIMO()",
+    "=SOMA()",
+    "=MÉDIA()"
+   ],
+   "a": 1,
+   "exp": "=MÍNIMO(intervalo) mostra o menor número encontrado."
+  },
+  {
+   "id": "e-form-5",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual função conta quantos números existem em um intervalo?",
+   "o": [
+    "=CONT.NÚM()",
+    "=SOMA()",
+    "=MÉDIA()",
+    "=MÁXIMO()"
+   ],
+   "a": 0,
+   "exp": "=CONT.NÚM(intervalo) conta apenas as células que têm números."
+  },
+  {
+   "id": "e-form-6",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual fórmula calcula o total dessas três células?",
+   "o": [
+    "=SOMA(A1:A3)",
+    "=MÉDIA(A1:A3)",
+    "=MÁXIMO(A1:A3)",
+    "=CONT.NÚM(A1:A3)"
+   ],
+   "a": 0,
+   "exp": "=SOMA(A1:A3) resulta em 60 — a soma de 10 + 20 + 30.",
+   "ctx": "Em A1, A2 e A3 estão os valores 10, 20 e 30."
+  },
+  {
+   "id": "e-form-7",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual fórmula descobre o valor médio dessas células?",
+   "o": [
+    "=SOMA(A1:A3)",
+    "=MÉDIA(A1:A3)",
+    "=MÍNIMO(A1:A3)",
+    "=CONT.NÚM(A1:A3)"
+   ],
+   "a": 1,
+   "exp": "=MÉDIA(A1:A3) resulta em 20 — a média de 10, 20 e 30.",
+   "ctx": "Em A1, A2 e A3 estão os valores 10, 20 e 30."
+  },
+  {
+   "id": "e-form-8",
+   "tema": "excel",
+   "d": 3,
+   "q": "Qual fórmula provavelmente foi usada para chegar a esse resultado?",
+   "o": [
+    "=MÉDIA(A1:A5)",
+    "=SOMA(A1:A5)",
+    "=MÁXIMO(A1:A5)",
+    "=CONT.NÚM(A1:A5)"
+   ],
+   "a": 1,
+   "exp": "Quando o resultado é o total de vários valores somados, a fórmula usada é =SOMA().",
+   "ctx": "Uma célula soma vários gastos acima dela e mostra o resultado R$ 150."
+  },
+  {
+   "id": "e-form-9",
+   "tema": "excel",
+   "d": 3,
+   "q": "Qual é o resultado dessa fórmula?",
+   "o": [
+    "50",
+    "60",
+    "70",
+    "100"
+   ],
+   "a": 1,
+   "exp": "10 + 20 + 30 = 60.",
+   "ctx": "=SOMA(10;20;30)"
+  },
+  {
+   "id": "e-sit-1",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual foi o total gasto?",
+   "o": [
+    "R$ 25",
+    "R$ 30",
+    "R$ 35",
+    "R$ 40"
+   ],
+   "a": 2,
+   "exp": "10 + 20 + 5 = 35.",
+   "ctx": "Lanche R$ 10, Caderno R$ 20, Caneta R$ 5."
+  },
+  {
+   "id": "e-sit-2",
+   "tema": "excel",
+   "d": 2,
+   "q": "Quanto você gastou com canetas?",
+   "o": [
+    "R$ 5",
+    "R$ 7",
+    "R$ 10",
+    "R$ 12"
+   ],
+   "a": 2,
+   "exp": "5 × R$ 2 = R$ 10. Multiplicação é a base do controle de compras.",
+   "ctx": "Caneta: quantidade 5, preço R$ 2 cada."
+  },
+  {
+   "id": "e-sit-3",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual o total gasto com cadernos?",
+   "o": [
+    "R$ 15",
+    "R$ 17",
+    "R$ 30",
+    "R$ 32"
+   ],
+   "a": 2,
+   "exp": "2 × R$ 15 = R$ 30.",
+   "ctx": "Caderno: quantidade 2, preço R$ 15 cada."
+  },
+  {
+   "id": "e-sit-4",
+   "tema": "excel",
+   "d": 1,
+   "q": "Para organizar notas escolares e calcular a média da turma, o melhor programa é:",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Nenhum deles"
+   ],
+   "a": 1,
+   "exp": "O Excel é feito para números, cálculos e organização de dados como notas."
+  },
+  {
+   "id": "e-sit-5",
+   "tema": "excel",
+   "d": 2,
+   "q": "Quanto sobrou?",
+   "o": [
+    "R$ 28",
+    "R$ 32",
+    "R$ 22",
+    "R$ 68"
+   ],
+   "a": 1,
+   "exp": "50 − 18 = 32.",
+   "ctx": "Você recebe R$ 50 de mesada e gasta R$ 18 em lanches."
+  },
+  {
+   "id": "e-sit-6",
+   "tema": "excel",
+   "d": 2,
+   "q": "Por que o Excel ajuda a controlar o estoque de uma lojinha?",
+   "o": [
+    "Porque cria apresentações bonitas",
+    "Porque organiza dados em tabelas e calcula totais automaticamente",
+    "Porque edita textos longos",
+    "Porque grava vídeos"
+   ],
+   "a": 1,
+   "exp": "Tabelas + fórmulas tornam fácil saber quantidades, totais e o que está em falta."
+  },
+  {
+   "id": "e-sit-7",
+   "tema": "excel",
+   "d": 1,
+   "q": "Uma lista de compras com preços e quantidades é mais fácil de somar em:",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 1,
+   "exp": "O Excel calcula automaticamente totais a partir de fórmulas."
+  },
+  {
+   "id": "e-graf-4",
+   "tema": "excel",
+   "d": 2,
+   "q": "Um gráfico de pizza com 8 fatias muito parecidas é uma boa escolha?",
+   "o": [
+    "Sim, sempre",
+    "Não — fica difícil comparar fatias parecidas",
+    "Sim, porque pizza é bonito",
+    "Não, porque pizza não existe no Excel"
+   ],
+   "a": 1,
+   "exp": "Com muitas fatias parecidas, um gráfico de barras compara os valores com muito mais clareza."
+  },
+  {
+   "id": "e-graf-5",
+   "tema": "excel",
+   "d": 1,
+   "q": "Para comparar a quantidade de alunos por faixa de idade, o gráfico mais indicado é:",
+   "o": [
+    "Pizza",
+    "Barras",
+    "Nenhum gráfico",
+    "Linha"
+   ],
+   "a": 1,
+   "exp": "Barras comparam grupos diferentes (faixas de idade) de forma clara."
+  },
+  {
+   "id": "e-fund-9",
+   "tema": "excel",
+   "d": 3,
+   "q": "Uma célula mostra ##### em vez do número. O que provavelmente aconteceu?",
+   "o": [
+    "A coluna está estreita demais para exibir o valor",
+    "A fórmula está incorreta",
+    "O arquivo está corrompido",
+    "O valor é negativo"
+   ],
+   "a": 0,
+   "exp": "##### indica só que a coluna é estreita demais — basta alargar a coluna para o número aparecer."
+  },
+  {
+   "id": "e-form-11",
+   "tema": "excel",
+   "d": 3,
+   "q": "Você quer que, ao copiar uma fórmula para outras células, a referência a uma célula específica (como a taxa em B1) NUNCA mude. O que fazer?",
+   "o": [
+    "Transformar em referência absoluta: $B$1",
+    "Escrever o valor de novo em cada fórmula",
+    "Usar aspas ao redor de B1",
+    "Não é possível travar uma referência"
+   ],
+   "a": 0,
+   "exp": "Os cifrões ($) travam a coluna e/ou a linha: $B$1 sempre aponta para B1, mesmo copiando a fórmula para outro lugar."
+  },
+  {
+   "id": "e-form-12",
+   "tema": "excel",
+   "d": 3,
+   "q": "Qual função verifica uma condição e retorna um valor se for verdadeira e outro se for falsa?",
+   "o": [
+    "=SE(condição; verdadeiro; falso)",
+    "=SOMA(condição)",
+    "=PROCV(condição)",
+    "=CONT.SE(condição)"
+   ],
+   "a": 0,
+   "exp": "=SE(teste_lógico; valor_se_verdadeiro; valor_se_falso) é a função condicional básica do Excel."
+  },
+  {
+   "id": "e-form-13",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual função conta quantas células de um intervalo contêm números?",
+   "o": [
+    "=CONT.NÚM()",
+    "=CONT.SE()",
+    "=SOMA()",
+    "=MÉDIA()"
+   ],
+   "a": 0,
+   "exp": "=CONT.NÚM(intervalo) conta apenas as células que têm valores numéricos."
+  },
+  {
+   "id": "e-graf-7",
+   "tema": "excel",
+   "d": 3,
+   "q": "Você quer mostrar a evolução das vendas mês a mês ao longo de um ano inteiro. Qual gráfico comunica melhor essa tendência?",
+   "o": [
+    "Gráfico de linhas",
+    "Gráfico de pizza",
+    "Gráfico de rosca",
+    "Nenhum gráfico, só uma tabela"
+   ],
+   "a": 0,
+   "exp": "Gráficos de linha são ideais para mostrar tendências e mudanças ao longo do tempo."
+  },
+  {
+   "id": "e-sit-8",
+   "tema": "excel",
+   "d": 2,
+   "q": "Você tem uma lista de 200 alunos e quer saber rapidamente a nota de um aluno específico pelo nome. Qual função busca isso?",
+   "o": [
+    "=PROCV()",
+    "=SOMA()",
+    "=MÉDIA()",
+    "=CONT.SE()"
+   ],
+   "a": 0,
+   "exp": "=PROCV (Procura Vertical) busca um valor em uma coluna e retorna uma informação correspondente de outra coluna."
+  },
+  {
+   "id": "e-sit-9",
+   "tema": "excel",
+   "d": 3,
+   "q": "Numa planilha de controle de estoque, você quer somar apenas o valor dos produtos da categoria 'Eletrônicos'. Qual função faz essa soma condicional?",
+   "o": [
+    "=SOMASE()",
+    "=SOMA()",
+    "=CONT.SE()",
+    "=MÉDIA()"
+   ],
+   "a": 0,
+   "exp": "=SOMASE(intervalo_critério; critério; intervalo_soma) soma apenas os valores que atendem a uma condição."
+  },
+  {
+   "id": "e-cel-1",
+   "tema": "excel",
+   "d": 1,
+   "q": "Como é chamado um grupo de células, como de A1 até A5?",
+   "o": [
+    "Intervalo (range)",
+    "Fórmula",
+    "Gráfico",
+    "Filtro"
+   ],
+   "a": 0,
+   "exp": "Um conjunto de células adjacentes, como A1:A5, é chamado de intervalo (range) — muito usado dentro de fórmulas."
+  },
+  {
+   "id": "e-cel-3",
+   "tema": "excel",
+   "d": 3,
+   "q": "Ao congelar painéis (Exibir > Congelar Painéis) na primeira linha, o que acontece ao rolar a planilha para baixo?",
+   "o": [
+    "A primeira linha permanece visível, o resto rola normalmente",
+    "A planilha inteira para de rolar",
+    "Todas as linhas ficam congeladas",
+    "As colunas somem"
+   ],
+   "a": 0,
+   "exp": "Congelar painéis mantém cabeçalhos (linhas ou colunas) sempre visíveis enquanto o restante dos dados rola."
+  },
+  {
+   "id": "p-fund-1",
+   "tema": "ppt",
+   "d": 1,
+   "q": "O que é um 'slide'?",
+   "o": [
+    "Um arquivo de música",
+    "Uma página de uma apresentação",
+    "Uma fórmula de cálculo",
+    "Um tipo de fonte"
+   ],
+   "a": 1,
+   "exp": "Cada slide é como uma página da sua apresentação."
+  },
+  {
+   "id": "p-fund-2",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Um conjunto de slides forma uma:",
+   "o": [
+    "Planilha",
+    "Apresentação",
+    "Tabela",
+    "Lista"
+   ],
+   "a": 1,
+   "exp": "Vários slides juntos, em sequência, formam uma apresentação."
+  },
+  {
+   "id": "p-fund-3",
+   "tema": "ppt",
+   "d": 1,
+   "q": "O 'layout' de um slide define:",
+   "o": [
+    "A cor do papel",
+    "Como os elementos estão organizados no slide",
+    "O nome do arquivo",
+    "O tamanho do arquivo"
+   ],
+   "a": 1,
+   "exp": "O layout é a estrutura: onde ficam título, texto, imagens etc."
+  },
+  {
+   "id": "p-fund-4",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Um 'tema' no PowerPoint é:",
+   "o": [
+    "Um conjunto visual de cores, fontes e estilos",
+    "Um vídeo",
+    "Uma fórmula",
+    "Um documento de texto"
+   ],
+   "a": 0,
+   "exp": "Um tema aplica uma identidade visual coerente a toda a apresentação."
+  },
+  {
+   "id": "p-fund-5",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual tecla inicia a apresentação de slides desde o começo?",
+   "o": [
+    "F1",
+    "F5",
+    "F12",
+    "Esc"
+   ],
+   "a": 1,
+   "exp": "F5 coloca a apresentação em tela cheia a partir do primeiro slide."
+  },
+  {
+   "id": "p-fund-6",
+   "tema": "ppt",
+   "d": 2,
+   "q": "O que é uma 'transição'?",
+   "o": [
+    "O texto de um slide",
+    "O efeito de mudança entre um slide e outro",
+    "Uma cor de fundo",
+    "Um gráfico"
+   ],
+   "a": 1,
+   "exp": "Transições são os efeitos visuais ao passar de um slide para o próximo."
+  },
+  {
+   "id": "p-fund-7",
+   "tema": "ppt",
+   "d": 2,
+   "q": "O que é uma 'animação' dentro de um slide?",
+   "o": [
+    "A troca entre slides",
+    "O movimento de um elemento dentro do mesmo slide",
+    "O nome do arquivo",
+    "A fonte do texto"
+   ],
+   "a": 1,
+   "exp": "Animações fazem elementos (texto, imagens) se moverem ou aparecerem dentro do mesmo slide."
+  },
+  {
+   "id": "p-des-1",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual destas opções representa um slide bem organizado?",
+   "o": [
+    "Muito texto apertado, sem espaço",
+    "Título claro, pouco texto e uma imagem",
+    "Fundo escuro com texto escuro",
+    "Fontes diferentes em cada linha"
+   ],
+   "a": 1,
+   "exp": "Slides bons são simples: uma ideia central, pouco texto e apoio visual."
+  },
+  {
+   "id": "p-des-2",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Por que 'menos é mais' em apresentações?",
+   "o": [
+    "Porque apresentações devem ter fundo preto",
+    "Porque muito texto cansa e distrai a plateia",
+    "Porque slides sem texto são proibidos",
+    "Porque isso deixa o arquivo maior"
+   ],
+   "a": 1,
+   "exp": "Textos longos fazem a plateia ler em vez de ouvir quem apresenta."
+  },
+  {
+   "id": "p-des-3",
+   "tema": "ppt",
+   "d": 2,
+   "q": "O que é 'hierarquia visual' em um slide?",
+   "o": [
+    "Usar tamanhos e destaques para guiar o olhar do mais para o menos importante",
+    "Colocar tudo do mesmo tamanho",
+    "Usar apenas uma cor",
+    "Não usar imagens"
+   ],
+   "a": 0,
+   "exp": "A hierarquia visual mostra o que é mais importante primeiro, usando tamanho, cor e posição."
+  },
+  {
+   "id": "p-des-4",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Texto branco sobre um fundo amarelo claro tem:",
+   "o": [
+    "Ótimo contraste",
+    "Baixo contraste",
+    "Contraste perfeito para todos",
+    "Nenhuma diferença"
+   ],
+   "a": 1,
+   "exp": "Cores claras próximas entre si dificultam a leitura — busque sempre contraste forte."
+  },
+  {
+   "id": "p-des-5",
+   "tema": "ppt",
+   "d": 1,
+   "q": "O espaçamento entre elementos em um slide ajuda a:",
+   "o": [
+    "Confundir a plateia",
+    "Deixar o slide mais poluído",
+    "Tornar a leitura mais confortável",
+    "Diminuir a fonte automaticamente"
+   ],
+   "a": 2,
+   "exp": "Espaço em branco (respiro) deixa o slide mais fácil de ler e mais elegante."
+  },
+  {
+   "id": "p-des-6",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Qual destas é uma boa prática de alinhamento?",
+   "o": [
+    "Cada elemento em uma posição aleatória",
+    "Elementos alinhados em uma grade organizada",
+    "Textos sempre girados",
+    "Ícones sobrepostos ao texto"
+   ],
+   "a": 1,
+   "exp": "Alinhar elementos em uma grade invisível deixa o slide com aparência profissional."
+  },
+  {
+   "id": "p-des-7",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual tipo de imagem costuma funcionar melhor em uma apresentação profissional?",
+   "o": [
+    "Pixelada e de baixa qualidade",
+    "Nítida e relacionada ao conteúdo",
+    "Qualquer imagem aleatória",
+    "Nenhuma imagem"
+   ],
+   "a": 1,
+   "exp": "Imagens nítidas e relevantes reforçam a mensagem em vez de distrair."
+  },
+  {
+   "id": "p-des-8",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Combinar mais de 4 fontes diferentes em uma apresentação é:",
+   "o": [
+    "Uma ótima prática",
+    "Uma prática que deixa o design confuso",
+    "Obrigatório",
+    "Indiferente"
+   ],
+   "a": 1,
+   "exp": "Poucas fontes (1 a 2) mantêm a apresentação consistente e profissional."
+  },
+  {
+   "id": "p-sit-1",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Você vai apresentar um trabalho de Ciências para a turma. O melhor programa é:",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 2,
+   "exp": "Apresentações com slides são a especialidade do PowerPoint."
+  },
+  {
+   "id": "p-sit-2",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Numa apresentação profissional de trabalho, o tom visual deve ser:",
+   "o": [
+    "Bagunçado e colorido demais",
+    "Limpo, consistente e objetivo",
+    "Cheio de textos longos",
+    "Sem nenhum título"
+   ],
+   "a": 1,
+   "exp": "Consistência e objetividade transmitem profissionalismo."
+  },
+  {
+   "id": "p-sit-3",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Em uma apresentação de projeto para investidores, o que mais importa mostrar com clareza?",
+   "o": [
+    "Apenas imagens sem dados",
+    "O problema, a solução e os principais números",
+    "Uma lista de memes",
+    "Só o histórico pessoal do autor"
+   ],
+   "a": 1,
+   "exp": "Investidores querem entender rápido: problema, solução e evidências (números)."
+  },
+  {
+   "id": "p-sit-4",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Em um seminário escolar, quantas ideias principais é recomendável colocar por slide?",
+   "o": [
+    "Uma ideia principal",
+    "Dez ideias",
+    "Todo o conteúdo do trabalho",
+    "Nenhuma ideia"
+   ],
+   "a": 0,
+   "exp": "Um slide, uma ideia — isso ajuda a plateia a acompanhar sem se perder."
+  },
+  {
+   "id": "p-sit-5",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Para uma apresentação pessoal (como um portfólio), é importante mostrar:",
+   "o": [
+    "Só texto corrido",
+    "Projetos com imagens e uma narrativa clara",
+    "Apenas uma tabela de números",
+    "Nada, só o nome"
+   ],
+   "a": 1,
+   "exp": "Um portfólio conta uma história visual dos seus projetos e conquistas."
+  },
+  {
+   "id": "p-sit-6",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Comparando dois slides sobre o mesmo tema — um com parede de texto e outro com título + 3 bullets curtos + imagem — qual apresentar?",
+   "o": [
+    "O da parede de texto, porque tem mais informação",
+    "O com título, bullets curtos e imagem, porque é mais fácil de acompanhar",
+    "Nenhum dos dois",
+    "Os dois ao mesmo tempo"
+   ],
+   "a": 1,
+   "exp": "Slides objetivos com apoio visual prendem mais a atenção do que paredes de texto."
+  },
+  {
+   "id": "p-fund-9",
+   "tema": "ppt",
+   "d": 3,
+   "q": "Qual modo de exibição do PowerPoint mostra anotações que só o apresentador vê, nunca a plateia?",
+   "o": [
+    "Modo de Apresentador",
+    "Modo de Leitura",
+    "Classificação de Slides",
+    "Modo Normal"
+   ],
+   "a": 0,
+   "exp": "O Modo de Apresentador mostra anotações, próximo slide e cronômetro na tela do apresentador, enquanto a plateia vê só o slide atual."
+  },
+  {
+   "id": "p-des-9",
+   "tema": "ppt",
+   "d": 3,
+   "q": "Um slide usa texto amarelo claro sobre fundo branco. Qual é o principal problema desse design?",
+   "o": [
+    "Contraste baixo — o texto fica difícil de ler",
+    "Falta de animação",
+    "Poucas imagens",
+    "Fonte muito grande"
+   ],
+   "a": 0,
+   "exp": "Contraste insuficiente entre texto e fundo prejudica a leitura, especialmente à distância ou em telas ruins."
+  },
+  {
+   "id": "p-des-10",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Qual é a regra prática mais conhecida para não sobrecarregar um slide de texto?",
+   "o": [
+    "Regra do 6x6: no máximo 6 linhas com 6 palavras cada",
+    "Sempre usar exatamente 100 palavras por slide",
+    "Nunca usar mais de uma cor",
+    "Sempre usar letras maiúsculas"
+   ],
+   "a": 0,
+   "exp": "A regra do 6x6 é uma diretriz popular para manter slides limpos: poucas linhas, poucas palavras por linha."
+  },
+  {
+   "id": "p-org-3",
+   "tema": "ppt",
+   "d": 3,
+   "q": "Você quer que a mesma logo e rodapé apareçam automaticamente em todos os slides, sem copiar e colar em cada um. Qual recurso usar?",
+   "o": [
+    "Slide Mestre",
+    "Anotações do slide",
+    "Modo de Leitura",
+    "Transições"
+   ],
+   "a": 0,
+   "exp": "O Slide Mestre define elementos (como logo e rodapé) que se repetem automaticamente em todos os slides do modelo."
+  },
+  {
+   "id": "p-sit-7",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Você vai apresentar um trabalho de 5 minutos para a turma. Quantos slides de conteúdo (sem contar capa e conclusão) é mais razoável preparar?",
+   "o": [
+    "De 3 a 6 slides",
+    "20 slides",
+    "1 slide só",
+    "50 slides"
+   ],
+   "a": 0,
+   "exp": "Em apresentações curtas, menos slides bem escolhidos comunicam melhor do que muitos slides apressados."
+  },
+  {
+   "id": "p-apres-1",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Durante a apresentação de slides, qual tecla encerra a exibição a qualquer momento?",
+   "o": [
+    "Esc",
+    "F5",
+    "Ctrl + Z",
+    "Tab"
+   ],
+   "a": 0,
+   "exp": "Esc sai do modo de apresentação em tela cheia e volta para o modo de edição normal."
+  },
+  {
+   "id": "p-apres-3",
+   "tema": "ppt",
+   "d": 1,
+   "q": "O que costuma ficar no último slide de uma apresentação?",
+   "o": [
+    "Agradecimento e espaço para perguntas",
+    "O maior título de todos",
+    "A introdução",
+    "Uma imagem aleatória"
+   ],
+   "a": 0,
+   "exp": "Encerrar agradecendo e abrindo espaço para perguntas é uma prática comum e educada em apresentações."
+  },
+  {
+   "id": "g-prog-1",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso criar uma tabela com meus gastos do mês. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 1,
+   "exp": "Cálculos e tabelas numéricas são o forte do Excel."
+  },
+  {
+   "id": "g-prog-2",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso escrever uma redação para a escola. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 0,
+   "exp": "Textos e redações são feitos no Word."
+  },
+  {
+   "id": "g-prog-3",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso apresentar um projeto para a turma com slides. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 2,
+   "exp": "Slides e apresentações são a especialidade do PowerPoint."
+  },
+  {
+   "id": "g-prog-4",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso calcular a média de notas de 30 alunos. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 1,
+   "exp": "Cálculos com muitos números pedem o Excel e suas fórmulas."
+  },
+  {
+   "id": "g-prog-5",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso montar meu currículo para uma vaga de emprego. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 0,
+   "exp": "Currículos são documentos de texto — trabalho do Word."
+  },
+  {
+   "id": "g-prog-6",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso montar um gráfico com os resultados de uma pesquisa. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 1,
+   "exp": "Gráficos a partir de dados numéricos são feitos no Excel."
+  },
+  {
+   "id": "g-prog-7",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso criar um convite de aniversário para imprimir. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 0,
+   "exp": "Um convite para imprimir é, no fundo, um documento formatado — trabalho do Word."
+  },
+  {
+   "id": "g-prog-8",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso apresentar os resultados trimestrais da empresa em uma reunião. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 2,
+   "exp": "Reuniões com apresentação de resultados pedem slides — PowerPoint."
+  },
+  {
+   "id": "g-prog-9",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso organizar o controle de estoque de uma loja. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 1,
+   "exp": "Controle de estoque envolve números e cálculos — Excel."
+  },
+  {
+   "id": "g-prog-10",
+   "tema": "office",
+   "d": 1,
+   "q": "Preciso escrever uma carta formal para uma empresa. Qual programa eu uso?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "a": 0,
+   "exp": "Cartas são documentos de texto — trabalho do Word."
+  },
+  {
+   "id": "g-atalho-1",
+   "tema": "office",
+   "d": 1,
+   "q": "Qual atalho serve para: desfazer a última ação?",
+   "o": [
+    "Ctrl + S",
+    "Ctrl + B",
+    "Ctrl + 0",
+    "Ctrl + Z"
+   ],
+   "a": 3,
+   "exp": "Ctrl + Z é universal em quase todos os programas do Office."
+  },
+  {
+   "id": "g-atalho-2",
+   "tema": "office",
+   "d": 1,
+   "q": "Qual atalho serve para: no powerpoint: salvar a apresentação?",
+   "o": [
+    "Ctrl + V",
+    "Ctrl + I",
+    "Ctrl + Z",
+    "Ctrl + S"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint, Ctrl + S salva o progresso — use sempre! (No Word e no Excel é Ctrl + B.)"
+  },
+  {
+   "id": "g-atalho-3",
+   "tema": "office",
+   "d": 1,
+   "q": "Qual atalho serve para: copiar a seleção?",
+   "o": [
+    "Ctrl + V",
+    "Ctrl + 0",
+    "Ctrl + X",
+    "Ctrl + C"
+   ],
+   "a": 3,
+   "exp": "Ctrl + C copia para a área de transferência."
+  },
+  {
+   "id": "g-atalho-4",
+   "tema": "office",
+   "d": 1,
+   "q": "Qual atalho serve para: colar o conteúdo copiado?",
+   "o": [
+    "Ctrl + X",
+    "Ctrl + Shift + V",
+    "F5",
+    "Ctrl + V"
+   ],
+   "a": 3,
+   "exp": "Ctrl + V cola o último conteúdo copiado ou recortado."
+  },
+  {
+   "id": "g-atalho-5",
+   "tema": "office",
+   "d": 2,
+   "q": "Qual atalho serve para: no word: abrir um documento existente?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + X",
+    "Ctrl + Home",
+    "Ctrl + A"
+   ],
+   "a": 3,
+   "exp": "No Word e no Excel (Microsoft 365 em português), Ctrl + A abre um arquivo existente."
+  },
+  {
+   "id": "g-atalho-6",
+   "tema": "office",
+   "d": 2,
+   "q": "Qual atalho serve para: recortar a seleção?",
+   "o": [
+    "ESCAPE",
+    "Ctrl + 9",
+    "Ctrl + 0",
+    "Ctrl + X"
+   ],
+   "a": 3,
+   "exp": "Ctrl + X copia e remove ao mesmo tempo."
+  },
+  {
+   "id": "g-atalho-7",
+   "tema": "office",
+   "d": 1,
+   "q": "Qual destes é um atalho válido do Office?",
+   "o": [
+    "Ctrl + Alt + Del apaga o texto selecionado",
+    "Ctrl + S salva a apresentação no PowerPoint",
+    "Ctrl + 9 imprime o documento",
+    "Ctrl + 0 desfaz a última ação"
+   ],
+   "a": 1,
+   "exp": "No PowerPoint, Ctrl + S salva a apresentação. No Word e no Excel, salvar é Ctrl + B."
+  },
+  {
+   "id": "g-prog-11",
+   "tema": "office",
+   "d": 3,
+   "q": "Você precisa montar uma lista de 40 alunos, calcular a média da turma automaticamente e destacar quem ficou abaixo da média. Qual programa é o mais indicado?",
+   "o": [
+    "Excel",
+    "Word",
+    "PowerPoint",
+    "Qualquer um serve igualmente bem"
+   ],
+   "a": 0,
+   "exp": "Cálculos automáticos (médias) e destaque condicional de valores são tarefas centrais do Excel."
+  },
+  {
+   "id": "g-prog-12",
+   "tema": "office",
+   "d": 3,
+   "q": "Você precisa entregar um relatório de texto de 10 páginas, com sumário automático e numeração de página. Qual programa usar?",
+   "o": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Nenhum dos três"
+   ],
+   "a": 0,
+   "exp": "Documentos longos com sumário e numeração automática são o ponto forte do Word."
+  },
+  {
+   "id": "g-atalho-8",
+   "tema": "office",
+   "d": 3,
+   "q": "Qual atalho serve para: localizar uma palavra no documento ou planilha?",
+   "o": [
+    "Ctrl + E",
+    "Ctrl + P",
+    "Ctrl + X",
+    "Ctrl + F"
+   ],
+   "a": 3,
+   "exp": "Ctrl + F abre a busca para localizar texto rapidamente em qualquer programa do Office."
+  },
+  {
+   "id": "g-atalho-9",
+   "tema": "office",
+   "d": 3,
+   "q": "Qual combinação de teclas normalmente refaz (repete) a última ação, desfeita ou não?",
+   "o": [
+    "Ctrl + Y",
+    "Ctrl + Z",
+    "Ctrl + R",
+    "Ctrl + D"
+   ],
+   "a": 0,
+   "exp": "Ctrl + Y ('Redo') refaz a última ação — o oposto de Ctrl + Z, que desfaz."
+  },
+  {
+   "id": "sc-w-1",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para abrir um documento existente?",
+   "o": [
+    "Ctrl + O",
+    "Ctrl + A",
+    "Ctrl + B",
+    "Ctrl + W"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365), Ctrl + A serve para abrir um documento existente."
+  },
+  {
+   "id": "sc-w-2",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para criar um novo documento?",
+   "o": [
+    "Ctrl + N",
+    "Ctrl + I",
+    "Ctrl + O",
+    "Ctrl + S"
+   ],
+   "a": 2,
+   "exp": "No Word (Microsoft 365), Ctrl + O serve para criar um novo documento."
+  },
+  {
+   "id": "sc-w-2-tecla",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: no word: criar um novo documento?",
+   "o": [
+    "Ctrl + I",
+    "F5",
+    "Ctrl + V",
+    "Ctrl + O"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + O serve para criar um novo documento."
+  },
+  {
+   "id": "sc-w-3",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para salvar o documento?",
+   "o": [
+    "Ctrl + R",
+    "Ctrl + Z",
+    "Ctrl + Y",
+    "Ctrl + B"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + B serve para salvar o documento."
+  },
+  {
+   "id": "sc-w-3-tecla",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: no word: salvar o documento?",
+   "o": [
+    "Ctrl + V",
+    "F5",
+    "Ctrl + Home",
+    "Ctrl + B"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + B serve para salvar o documento."
+  },
+  {
+   "id": "sc-w-4",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para fechar o documento?",
+   "o": [
+    "Ctrl + W",
+    "Ctrl + Alt + S",
+    "Ctrl + A",
+    "Ctrl + O"
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365), Ctrl + W serve para fechar o documento."
+  },
+  {
+   "id": "sc-w-5",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para recortar o conteúdo selecionado?",
+   "o": [
+    "Ctrl + Shift + V",
+    "Ctrl + X",
+    "Ctrl + N",
+    "Ctrl + I"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365), Ctrl + X serve para recortar o conteúdo selecionado."
+  },
+  {
+   "id": "sc-w-6",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para copiar o conteúdo selecionado?",
+   "o": [
+    "Ctrl + Q",
+    "Ctrl + R",
+    "Ctrl + C",
+    "Ctrl + Z"
+   ],
+   "a": 2,
+   "exp": "No Word (Microsoft 365), Ctrl + C serve para copiar o conteúdo selecionado."
+  },
+  {
+   "id": "sc-w-7",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para colar o conteúdo da área de transferência?",
+   "o": [
+    "Ctrl + Rolagem do mouse",
+    "Ctrl + Alt + S",
+    "Ctrl + A",
+    "Ctrl + V"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + V serve para colar o conteúdo da área de transferência."
+  },
+  {
+   "id": "sc-w-8",
+   "tema": "word",
+   "d": 3,
+   "q": "No Word, qual é o atalho para colar apenas o texto, sem a formatação?",
+   "o": [
+    "Ctrl + Shift + V",
+    "Ctrl + N",
+    "Ctrl + I",
+    "Ctrl + ["
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365), Ctrl + Shift + V serve para colar apenas o texto, sem a formatação."
+  },
+  {
+   "id": "sc-w-8-tecla",
+   "tema": "word",
+   "d": 3,
+   "q": "Qual atalho serve para: no word: colar apenas o texto, sem a formatação?",
+   "o": [
+    "Ctrl + I",
+    "Ctrl + E",
+    "Ctrl + S",
+    "Ctrl + Shift + V"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + Shift + V serve para colar apenas o texto, sem a formatação."
+  },
+  {
+   "id": "sc-w-9",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para aplicar negrito ao texto?",
+   "o": [
+    "Ctrl + E",
+    "Ctrl + N",
+    "Ctrl + Q",
+    "Ctrl + R"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365), Ctrl + N serve para aplicar negrito ao texto."
+  },
+  {
+   "id": "sc-w-10",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para aplicar itálico ao texto?",
+   "o": [
+    "Ctrl + 0",
+    "Ctrl + Rolagem do mouse",
+    "Ctrl + I",
+    "Ctrl + Alt + S"
+   ],
+   "a": 2,
+   "exp": "No Word (Microsoft 365), Ctrl + I serve para aplicar itálico ao texto."
+  },
+  {
+   "id": "sc-w-11",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para sublinhar o texto?",
+   "o": [
+    "Ctrl + R",
+    "Ctrl + Z",
+    "Ctrl + Y",
+    "Ctrl + S"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + S serve para sublinhar o texto."
+  },
+  {
+   "id": "sc-w-12",
+   "tema": "word",
+   "d": 3,
+   "q": "No Word, qual é o atalho para diminuir a fonte em 1 ponto?",
+   "o": [
+    "Ctrl + [",
+    "Ctrl + ]",
+    "Ctrl + E",
+    "Ctrl + Q"
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365), Ctrl + [ serve para diminuir a fonte em 1 ponto."
+  },
+  {
+   "id": "sc-w-13",
+   "tema": "word",
+   "d": 3,
+   "q": "No Word, qual é o atalho para aumentar a fonte em 1 ponto?",
+   "o": [
+    "Ctrl + Sinal de subtração (-)",
+    "Ctrl + ]",
+    "Ctrl + 0",
+    "Ctrl + Rolagem do mouse"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365), Ctrl + ] serve para aumentar a fonte em 1 ponto."
+  },
+  {
+   "id": "sc-w-14",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para centralizar o texto?",
+   "o": [
+    "Ctrl + W",
+    "Ctrl + X",
+    "Ctrl + E",
+    "Ctrl + C"
+   ],
+   "a": 2,
+   "exp": "No Word (Microsoft 365), Ctrl + E serve para centralizar o texto."
+  },
+  {
+   "id": "sc-w-14-tecla",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual atalho serve para: no word: centralizar o texto?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + 9",
+    "Ctrl + Z",
+    "Ctrl + E"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + E serve para centralizar o texto."
+  },
+  {
+   "id": "sc-w-15",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para alinhar o texto à esquerda?",
+   "o": [
+    "Ctrl + S",
+    "Ctrl + [",
+    "Ctrl + ]",
+    "Ctrl + Q"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + Q serve para alinhar o texto à esquerda."
+  },
+  {
+   "id": "sc-w-16",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para alinhar o texto à direita?",
+   "o": [
+    "Ctrl + R",
+    "Ctrl + A",
+    "Ctrl + O",
+    "Ctrl + B"
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365), Ctrl + R serve para alinhar o texto à direita."
+  },
+  {
+   "id": "sc-w-16-tecla",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual atalho serve para: no word: alinhar o texto à direita?",
+   "o": [
+    "Ctrl + S",
+    "Ctrl + Z",
+    "Ctrl + E",
+    "Ctrl + R"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + R serve para alinhar o texto à direita."
+  },
+  {
+   "id": "sc-w-17",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para cancelar um comando?",
+   "o": [
+    "Ctrl + Z",
+    "Esc",
+    "Ctrl + Y",
+    "Ctrl + Sinal de adição (+)"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365), Esc serve para cancelar um comando."
+  },
+  {
+   "id": "sc-w-17-tecla",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual atalho serve para: no word: cancelar um comando?",
+   "o": [
+    "Ctrl + Shift + V",
+    "Ctrl + Z",
+    "Ctrl + 9",
+    "ESCAPE"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Esc serve para cancelar um comando."
+  },
+  {
+   "id": "sc-w-18",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para desfazer a ação anterior?",
+   "o": [
+    "Ctrl + I",
+    "Ctrl + S",
+    "Ctrl + Z",
+    "Ctrl + ["
+   ],
+   "a": 2,
+   "exp": "No Word (Microsoft 365), Ctrl + Z serve para desfazer a ação anterior."
+  },
+  {
+   "id": "sc-w-19",
+   "tema": "word",
+   "d": 1,
+   "q": "No Word, qual é o atalho para refazer a ação anterior?",
+   "o": [
+    "Ctrl + Z",
+    "Ctrl + Sinal de adição (+)",
+    "Ctrl + Sinal de subtração (-)",
+    "Ctrl + Y"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + Y serve para refazer a ação anterior."
+  },
+  {
+   "id": "sc-w-20",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para ampliar o zoom?",
+   "o": [
+    "Ctrl + Sinal de adição (+)",
+    "Ctrl + Shift + V",
+    "Ctrl + N",
+    "Ctrl + I"
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365), Ctrl + Sinal de adição (+) serve para ampliar o zoom."
+  },
+  {
+   "id": "sc-w-21",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para reduzir o zoom?",
+   "o": [
+    "Ctrl + R",
+    "Ctrl + Sinal de subtração (-)",
+    "Ctrl + Z",
+    "Ctrl + Y"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365), Ctrl + Sinal de subtração (-) serve para reduzir o zoom."
+  },
+  {
+   "id": "sc-w-22",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para voltar o zoom para 100%?",
+   "o": [
+    "Ctrl + R",
+    "Ctrl + Z",
+    "Ctrl + 0",
+    "Ctrl + Y"
+   ],
+   "a": 2,
+   "exp": "No Word (Microsoft 365), Ctrl + 0 serve para voltar o zoom para 100%."
+  },
+  {
+   "id": "sc-w-22-tecla",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual atalho serve para: no word: voltar o zoom para 100%?",
+   "o": [
+    "Ctrl + V",
+    "F5",
+    "Ctrl + C",
+    "Ctrl + 0"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + 0 serve para voltar o zoom para 100%."
+  },
+  {
+   "id": "sc-w-23",
+   "tema": "word",
+   "d": 2,
+   "q": "No Word, qual é o atalho para aumentar ou diminuir o zoom com o mouse?",
+   "o": [
+    "Ctrl + Shift + V",
+    "Ctrl + N",
+    "Ctrl + I",
+    "Ctrl + Rolagem do mouse"
+   ],
+   "a": 3,
+   "exp": "No Word (Microsoft 365), Ctrl + Rolagem do mouse serve para aumentar ou diminuir o zoom com o mouse."
+  },
+  {
+   "id": "sc-w-24",
+   "tema": "word",
+   "d": 3,
+   "q": "No Word, qual é o atalho para dividir a janela do documento?",
+   "o": [
+    "Ctrl + Alt + S",
+    "Ctrl + R",
+    "Ctrl + Z",
+    "Ctrl + Y"
+   ],
+   "a": 0,
+   "exp": "No Word (Microsoft 365), Ctrl + Alt + S serve para dividir a janela do documento."
+  },
+  {
+   "id": "sc-w-25",
+   "tema": "word",
+   "d": 3,
+   "q": "No Word, qual é o atalho para remover a divisão da janela do documento?",
+   "o": [
+    "Ctrl + A",
+    "Alt + Shift + C",
+    "Ctrl + O",
+    "Ctrl + B"
+   ],
+   "a": 1,
+   "exp": "No Word (Microsoft 365), Alt + Shift + C serve para remover a divisão da janela do documento."
+  },
+  {
+   "id": "sc-e-1",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para fechar uma pasta de trabalho?",
+   "o": [
+    "Ctrl + A",
+    "Ctrl + W",
+    "Ctrl + B",
+    "Ctrl + C"
+   ],
+   "a": 1,
+   "exp": "No Excel (Microsoft 365), Ctrl + W serve para fechar uma pasta de trabalho."
+  },
+  {
+   "id": "sc-e-2",
+   "tema": "excel",
+   "d": 1,
+   "q": "No Excel, qual é o atalho para abrir uma pasta de trabalho?",
+   "o": [
+    "Ctrl + 0",
+    "Ctrl + W",
+    "Ctrl + A",
+    "Ctrl + B"
+   ],
+   "a": 2,
+   "exp": "No Excel (Microsoft 365), Ctrl + A serve para abrir uma pasta de trabalho."
+  },
+  {
+   "id": "sc-e-3",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ir para a guia Página Inicial?",
+   "o": [
+    "Alt + W",
+    "Shift + F10",
+    "Alt + C, B",
+    "Alt + H"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Alt + H serve para ir para a guia Página Inicial."
+  },
+  {
+   "id": "sc-e-4",
+   "tema": "excel",
+   "d": 1,
+   "q": "No Excel, qual é o atalho para salvar uma pasta de trabalho?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + V",
+    "Ctrl + Z",
+    "Ctrl + X"
+   ],
+   "a": 0,
+   "exp": "No Excel (Microsoft 365), Ctrl + B serve para salvar uma pasta de trabalho."
+  },
+  {
+   "id": "sc-e-4-tecla",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual atalho serve para: no excel: salvar uma pasta de trabalho?",
+   "o": [
+    "Ctrl + 0",
+    "Ctrl + S",
+    "Ctrl + I",
+    "Ctrl + B"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Ctrl + B serve para salvar uma pasta de trabalho."
+  },
+  {
+   "id": "sc-e-5",
+   "tema": "excel",
+   "d": 1,
+   "q": "No Excel, qual é o atalho para copiar a seleção?",
+   "o": [
+    "Ctrl + A",
+    "Ctrl + C",
+    "Ctrl + B",
+    "Ctrl + V"
+   ],
+   "a": 1,
+   "exp": "No Excel (Microsoft 365), Ctrl + C serve para copiar a seleção."
+  },
+  {
+   "id": "sc-e-6",
+   "tema": "excel",
+   "d": 1,
+   "q": "No Excel, qual é o atalho para colar a seleção?",
+   "o": [
+    "Ctrl + 0",
+    "Ctrl + W",
+    "Ctrl + V",
+    "Ctrl + A"
+   ],
+   "a": 2,
+   "exp": "No Excel (Microsoft 365), Ctrl + V serve para colar a seleção."
+  },
+  {
+   "id": "sc-e-7",
+   "tema": "excel",
+   "d": 1,
+   "q": "No Excel, qual é o atalho para desfazer a ação recente?",
+   "o": [
+    "Ctrl + Alt + N",
+    "Ctrl + 9",
+    "Ctrl + 0",
+    "Ctrl + Z"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Ctrl + Z serve para desfazer a ação recente."
+  },
+  {
+   "id": "sc-e-8",
+   "tema": "excel",
+   "d": 1,
+   "q": "No Excel, qual é o atalho para remover o conteúdo da célula?",
+   "o": [
+    "Delete (Apagar)",
+    "Alt + A",
+    "Alt + W",
+    "Shift + F10"
+   ],
+   "a": 0,
+   "exp": "No Excel (Microsoft 365), Delete (Apagar) serve para remover o conteúdo da célula."
+  },
+  {
+   "id": "sc-e-8-tecla",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual atalho serve para: no excel: remover o conteúdo da célula?",
+   "o": [
+    "Ctrl + V",
+    "ESCAPE",
+    "Ctrl + Shift + V",
+    "Delete"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Delete (Apagar) serve para remover o conteúdo da célula."
+  },
+  {
+   "id": "sc-e-9",
+   "tema": "excel",
+   "d": 3,
+   "q": "No Excel, qual é o atalho para escolher uma cor de preenchimento?",
+   "o": [
+    "Delete (Apagar)",
+    "Alt + C, R",
+    "Alt + N",
+    "Alt + H, A, C"
+   ],
+   "a": 1,
+   "exp": "No Excel (Microsoft 365), Alt + C, R serve para escolher uma cor de preenchimento."
+  },
+  {
+   "id": "sc-e-10",
+   "tema": "excel",
+   "d": 1,
+   "q": "No Excel, qual é o atalho para cortar a seleção?",
+   "o": [
+    "Ctrl + W",
+    "Ctrl + A",
+    "Ctrl + X",
+    "Ctrl + B"
+   ],
+   "a": 2,
+   "exp": "No Excel (Microsoft 365), Ctrl + X serve para cortar a seleção."
+  },
+  {
+   "id": "sc-e-11",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ir para a guia Inserir?",
+   "o": [
+    "Alt + P",
+    "Alt + A",
+    "Alt + W",
+    "Alt + N"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Alt + N serve para ir para a guia Inserir."
+  },
+  {
+   "id": "sc-e-12",
+   "tema": "excel",
+   "d": 3,
+   "q": "No Excel, qual é o atalho para aplicar negrito?",
+   "o": [
+    "Ctrl + Alt + N",
+    "Ctrl + X",
+    "Ctrl + 9",
+    "Ctrl + 0"
+   ],
+   "a": 0,
+   "exp": "No Excel (Microsoft 365), Ctrl + Alt + N serve para aplicar negrito."
+  },
+  {
+   "id": "sc-e-13",
+   "tema": "excel",
+   "d": 3,
+   "q": "No Excel, qual é o atalho para centralizar o conteúdo da célula?",
+   "o": [
+    "Alt + A",
+    "Alt + H, A, C",
+    "Alt + W",
+    "Shift + F10"
+   ],
+   "a": 1,
+   "exp": "No Excel (Microsoft 365), Alt + H, A, C serve para centralizar o conteúdo da célula."
+  },
+  {
+   "id": "sc-e-14",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ir para a guia Layout da Página?",
+   "o": [
+    "Alt + N",
+    "Alt + H, A, C",
+    "Alt + P",
+    "Alt + A"
+   ],
+   "a": 2,
+   "exp": "No Excel (Microsoft 365), Alt + P serve para ir para a guia Layout da Página."
+  },
+  {
+   "id": "sc-e-15",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ir para a guia Dados?",
+   "o": [
+    "Alt + M",
+    "Alt + H",
+    "Delete (Apagar)",
+    "Alt + A"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Alt + A serve para ir para a guia Dados."
+  },
+  {
+   "id": "sc-e-16",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ir para a guia Exibir?",
+   "o": [
+    "Alt + W",
+    "Alt + A",
+    "Shift + F10",
+    "Alt + C, B"
+   ],
+   "a": 0,
+   "exp": "No Excel (Microsoft 365), Alt + W serve para ir para a guia Exibir."
+  },
+  {
+   "id": "sc-e-17",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para abrir o menu de contexto?",
+   "o": [
+    "Alt + C, R",
+    "Shift + F10",
+    "Alt + N",
+    "Alt + H, A, C"
+   ],
+   "a": 1,
+   "exp": "No Excel (Microsoft 365), Shift + F10 serve para abrir o menu de contexto."
+  },
+  {
+   "id": "sc-e-17-tecla",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual atalho serve para: no excel: abrir o menu de contexto?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + 9",
+    "PAGEDOWN",
+    "Shift + F10"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Shift + F10 serve para abrir o menu de contexto."
+  },
+  {
+   "id": "sc-e-18",
+   "tema": "excel",
+   "d": 3,
+   "q": "No Excel, qual é o atalho para adicionar bordas?",
+   "o": [
+    "Alt + H, D, C",
+    "Alt + M",
+    "Alt + C, B",
+    "Alt + H"
+   ],
+   "a": 2,
+   "exp": "No Excel (Microsoft 365), Alt + C, B serve para adicionar bordas."
+  },
+  {
+   "id": "sc-e-19",
+   "tema": "excel",
+   "d": 3,
+   "q": "No Excel, qual é o atalho para excluir uma coluna?",
+   "o": [
+    "Alt + W",
+    "Shift + F10",
+    "Alt + C, B",
+    "Alt + H, D, C"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Alt + H, D, C serve para excluir uma coluna."
+  },
+  {
+   "id": "sc-e-20",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ir para a guia Fórmulas?",
+   "o": [
+    "Alt + M",
+    "Delete (Apagar)",
+    "Alt + C, R",
+    "Alt + N"
+   ],
+   "a": 0,
+   "exp": "No Excel (Microsoft 365), Alt + M serve para ir para a guia Fórmulas."
+  },
+  {
+   "id": "sc-e-21",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ocultar as linhas selecionadas?",
+   "o": [
+    "Ctrl + Z",
+    "Ctrl + 9",
+    "Ctrl + X",
+    "Ctrl + Alt + N"
+   ],
+   "a": 1,
+   "exp": "No Excel (Microsoft 365), Ctrl + 9 serve para ocultar as linhas selecionadas."
+  },
+  {
+   "id": "sc-e-21-tecla",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual atalho serve para: no excel: ocultar as linhas selecionadas?",
+   "o": [
+    "Ctrl + A",
+    "Ctrl + X",
+    "Ctrl + V",
+    "Ctrl + 9"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Ctrl + 9 serve para ocultar as linhas selecionadas."
+  },
+  {
+   "id": "sc-e-22",
+   "tema": "excel",
+   "d": 2,
+   "q": "No Excel, qual é o atalho para ocultar as colunas selecionadas?",
+   "o": [
+    "Ctrl + C",
+    "Ctrl + V",
+    "Ctrl + 0",
+    "Ctrl + Z"
+   ],
+   "a": 2,
+   "exp": "No Excel (Microsoft 365), Ctrl + 0 serve para ocultar as colunas selecionadas."
+  },
+  {
+   "id": "sc-e-22-tecla",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual atalho serve para: no excel: ocultar as colunas selecionadas?",
+   "o": [
+    "Ctrl + Z",
+    "Ctrl + K",
+    "Ctrl + R",
+    "Ctrl + 0"
+   ],
+   "a": 3,
+   "exp": "No Excel (Microsoft 365), Ctrl + 0 serve para ocultar as colunas selecionadas."
+  },
+  {
+   "id": "sc-p-1",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para criar uma nova apresentação?",
+   "o": [
+    "Ctrl + M",
+    "Ctrl + N",
+    "Ctrl + B",
+    "Ctrl + T"
+   ],
+   "a": 1,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + N serve para criar uma nova apresentação."
+  },
+  {
+   "id": "sc-p-2",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para adicionar um novo slide?",
+   "o": [
+    "Ctrl + Alt + M",
+    "Ctrl + Z",
+    "Ctrl + M",
+    "Ctrl + Y"
+   ],
+   "a": 2,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + M serve para adicionar um novo slide."
+  },
+  {
+   "id": "sc-p-2-tecla",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual atalho serve para: no powerpoint: adicionar um novo slide?",
+   "o": [
+    "Ctrl + X",
+    "Ctrl + Z",
+    "PAGEDOWN",
+    "Ctrl + M"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + M serve para adicionar um novo slide."
+  },
+  {
+   "id": "sc-p-3",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para aplicar negrito ao texto selecionado?",
+   "o": [
+    "Ctrl + M",
+    "Ctrl + T",
+    "Ctrl + X",
+    "Ctrl + B"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + B serve para aplicar negrito ao texto selecionado."
+  },
+  {
+   "id": "sc-p-3-tecla",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual atalho serve para: no powerpoint: aplicar negrito ao texto selecionado?",
+   "o": [
+    "Ctrl + S",
+    "Ctrl + Home",
+    "Ctrl + Z",
+    "Ctrl + B"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + B serve para aplicar negrito ao texto selecionado."
+  },
+  {
+   "id": "sc-p-4",
+   "tema": "ppt",
+   "d": 2,
+   "q": "No PowerPoint, qual é o atalho para abrir a caixa de diálogo Fonte?",
+   "o": [
+    "Ctrl + T",
+    "Ctrl + Z",
+    "Ctrl + Y",
+    "Ctrl + P"
+   ],
+   "a": 0,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + T serve para abrir a caixa de diálogo Fonte."
+  },
+  {
+   "id": "sc-p-5",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para recortar o texto, objeto ou slide selecionado?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + X",
+    "Ctrl + T",
+    "Ctrl + C"
+   ],
+   "a": 1,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + X serve para recortar o texto, objeto ou slide selecionado."
+  },
+  {
+   "id": "sc-p-6",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para copiar o texto, objeto ou slide selecionado?",
+   "o": [
+    "Ctrl + Y",
+    "Ctrl + P",
+    "Ctrl + C",
+    "Ctrl + S"
+   ],
+   "a": 2,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + C serve para copiar o texto, objeto ou slide selecionado."
+  },
+  {
+   "id": "sc-p-7",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para colar o texto, objeto ou slide copiado?",
+   "o": [
+    "Ctrl + T",
+    "Ctrl + X",
+    "Ctrl + C",
+    "Ctrl + V"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + V serve para colar o texto, objeto ou slide copiado."
+  },
+  {
+   "id": "sc-p-8",
+   "tema": "ppt",
+   "d": 2,
+   "q": "No PowerPoint, qual é o atalho para inserir um hiperlink?",
+   "o": [
+    "Ctrl + K",
+    "Ctrl + P",
+    "Ctrl + S",
+    "Ctrl + Q"
+   ],
+   "a": 0,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + K serve para inserir um hiperlink."
+  },
+  {
+   "id": "sc-p-8-tecla",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Qual atalho serve para: no powerpoint: inserir um hiperlink?",
+   "o": [
+    "Delete",
+    "Ctrl + K",
+    "PAGEDOWN",
+    "Shift + F10"
+   ],
+   "a": 1,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + K serve para inserir um hiperlink."
+  },
+  {
+   "id": "sc-p-9",
+   "tema": "ppt",
+   "d": 3,
+   "q": "No PowerPoint, qual é o atalho para inserir um novo comentário?",
+   "o": [
+    "Ctrl + X",
+    "Ctrl + Alt + M",
+    "Ctrl + C",
+    "Ctrl + V"
+   ],
+   "a": 1,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + Alt + M serve para inserir um novo comentário."
+  },
+  {
+   "id": "sc-p-10",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para desfazer a última ação?",
+   "o": [
+    "Ctrl + S",
+    "Ctrl + Q",
+    "Ctrl + Z",
+    "Ctrl + N"
+   ],
+   "a": 2,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + Z serve para desfazer a última ação."
+  },
+  {
+   "id": "sc-p-11",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para refazer a última ação?",
+   "o": [
+    "Ctrl + C",
+    "Ctrl + V",
+    "Ctrl + K",
+    "Ctrl + Y"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + Y serve para refazer a última ação."
+  },
+  {
+   "id": "sc-p-12",
+   "tema": "ppt",
+   "d": 2,
+   "q": "No PowerPoint, qual é o atalho para ir para o próximo slide?",
+   "o": [
+    "Page Down",
+    "Esc",
+    "Page Up",
+    "F5"
+   ],
+   "a": 0,
+   "exp": "No PowerPoint (Microsoft 365), Page Down serve para ir para o próximo slide."
+  },
+  {
+   "id": "sc-p-12-tecla",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Qual atalho serve para: no powerpoint: ir para o próximo slide?",
+   "o": [
+    "Ctrl + V",
+    "Ctrl + End",
+    "Ctrl + B",
+    "PAGEDOWN"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Page Down serve para ir para o próximo slide."
+  },
+  {
+   "id": "sc-p-13",
+   "tema": "ppt",
+   "d": 2,
+   "q": "No PowerPoint, qual é o atalho para ir para o slide anterior?",
+   "o": [
+    "Page Down",
+    "Page Up",
+    "F5",
+    "Esc"
+   ],
+   "a": 1,
+   "exp": "No PowerPoint (Microsoft 365), Page Up serve para ir para o slide anterior."
+  },
+  {
+   "id": "sc-p-13-tecla",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Qual atalho serve para: no powerpoint: ir para o slide anterior?",
+   "o": [
+    "Ctrl + E",
+    "Ctrl + Z",
+    "F5",
+    "PAGEUP"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Page Up serve para ir para o slide anterior."
+  },
+  {
+   "id": "sc-p-14",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para iniciar a apresentação de slides?",
+   "o": [
+    "Page Up",
+    "Esc",
+    "F5",
+    "Page Down"
+   ],
+   "a": 2,
+   "exp": "No PowerPoint (Microsoft 365), F5 serve para iniciar a apresentação de slides."
+  },
+  {
+   "id": "sc-p-14-tecla",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual atalho serve para: no powerpoint: iniciar a apresentação de slides?",
+   "o": [
+    "Ctrl + I",
+    "Ctrl + Z",
+    "Ctrl + V",
+    "F5"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), F5 serve para iniciar a apresentação de slides."
+  },
+  {
+   "id": "sc-p-15",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para encerrar a apresentação de slides?",
+   "o": [
+    "F5",
+    "Page Down",
+    "Page Up",
+    "Esc"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Esc serve para encerrar a apresentação de slides."
+  },
+  {
+   "id": "sc-p-15-tecla",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual atalho serve para: no powerpoint: encerrar a apresentação de slides?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + Z",
+    "Ctrl + C",
+    "ESCAPE"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Esc serve para encerrar a apresentação de slides."
+  },
+  {
+   "id": "sc-p-16",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para imprimir uma apresentação?",
+   "o": [
+    "Ctrl + P",
+    "Ctrl + M",
+    "Ctrl + B",
+    "Ctrl + T"
+   ],
+   "a": 0,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + P serve para imprimir uma apresentação."
+  },
+  {
+   "id": "sc-p-16-tecla",
+   "tema": "ppt",
+   "d": 1,
+   "q": "Qual atalho serve para: no powerpoint: imprimir uma apresentação?",
+   "o": [
+    "Shift + F10",
+    "Ctrl + X",
+    "Ctrl + Shift + V",
+    "Ctrl + P"
+   ],
+   "a": 3,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + P serve para imprimir uma apresentação."
+  },
+  {
+   "id": "sc-p-17",
+   "tema": "ppt",
+   "d": 1,
+   "q": "No PowerPoint, qual é o atalho para salvar a apresentação?",
+   "o": [
+    "Ctrl + Alt + M",
+    "Ctrl + S",
+    "Ctrl + Z",
+    "Ctrl + Y"
+   ],
+   "a": 1,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + S serve para salvar a apresentação."
+  },
+  {
+   "id": "sc-p-18",
+   "tema": "ppt",
+   "d": 2,
+   "q": "No PowerPoint, qual é o atalho para fechar o PowerPoint?",
+   "o": [
+    "Ctrl + B",
+    "Ctrl + T",
+    "Ctrl + Q",
+    "Ctrl + X"
+   ],
+   "a": 2,
+   "exp": "No PowerPoint (Microsoft 365), Ctrl + Q serve para fechar o PowerPoint."
+  },
+  {
+   "id": "i-arq-1",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual destes é um sistema operacional?",
+   "o": [
+    "Windows",
+    "Google Chrome",
+    "Excel",
+    "Adobe Reader"
+   ],
+   "a": 0,
+   "exp": "O sistema operacional (Windows, Linux, macOS) controla o computador e permite usar os outros programas."
+  },
+  {
+   "id": "i-arq-2",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual extensão identifica um arquivo do Word?",
+   "o": [
+    ".xlsx",
+    ".docx",
+    ".pptx",
+    ".jpg"
+   ],
+   "a": 1,
+   "exp": ".docx é o documento de texto do Word; .xlsx é do Excel e .pptx é do PowerPoint."
+  },
+  {
+   "id": "i-arq-3",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual extensão identifica uma planilha do Excel?",
+   "o": [
+    ".docx",
+    ".pptx",
+    ".xlsx",
+    ".zip"
+   ],
+   "a": 2,
+   "exp": ".xlsx é a extensão das pastas de trabalho do Excel."
+  },
+  {
+   "id": "i-arq-4",
+   "tema": "computador",
+   "d": 1,
+   "q": "Um arquivo chamado apresentacao_diretoria.pptx foi criado em qual programa?",
+   "o": [
+    "Word",
+    "Excel",
+    "Bloco de Notas",
+    "PowerPoint"
+   ],
+   "a": 3,
+   "exp": ".pptx é a extensão das apresentações do PowerPoint."
+  },
+  {
+   "id": "i-arq-5",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual destes arquivos é uma imagem?",
+   "o": [
+    "foto_produto_frente.jpg",
+    "contrato_fornecedor.pdf",
+    "backup_sistema.zip",
+    "video_treinamento.mp4"
+   ],
+   "a": 0,
+   "exp": ".jpg (e .png) são formatos de imagem. .pdf é documento, .zip é compactado e .mp4 é vídeo."
+  },
+  {
+   "id": "i-arq-6",
+   "tema": "computador",
+   "d": 1,
+   "q": "Um arquivo terminado em .zip é:",
+   "o": [
+    "Uma planilha",
+    "Um arquivo compactado, que pode reunir vários arquivos",
+    "Um vídeo",
+    "Uma foto"
+   ],
+   "a": 1,
+   "exp": "O formato .zip comprime e junta arquivos em um só, facilitando guardar e enviar."
+  },
+  {
+   "id": "i-arq-7",
+   "tema": "computador",
+   "d": 1,
+   "q": "Para que servem as pastas do computador?",
+   "o": [
+    "Deixar o computador mais rápido",
+    "Proteger contra vírus",
+    "Organizar os arquivos por assunto ou categoria",
+    "Imprimir documentos"
+   ],
+   "a": 2,
+   "exp": "Pastas agrupam arquivos parecidos e ajudam a encontrar tudo rapidamente."
+  },
+  {
+   "id": "i-arq-8",
+   "tema": "computador",
+   "d": 2,
+   "q": "Você assumiu um computador com 20 arquivos soltos na área de trabalho. Qual é o melhor primeiro passo?",
+   "o": [
+    "Excluir todos os arquivos",
+    "Renomear tudo com letras aleatórias",
+    "Deixar como está e só avisar o gerente",
+    "Planejar a estrutura de pastas antes de mover os arquivos"
+   ],
+   "a": 3,
+   "exp": "Organização profissional começa com um plano: decidir quais pastas existirão e o que vai em cada uma."
+  },
+  {
+   "id": "i-arq-9",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual nome de arquivo é mais organizado e fácil de encontrar depois?",
+   "o": [
+    "relatorio_janeiro_2026.pdf",
+    "arquivo novo (2) final.pdf",
+    "asdf.pdf",
+    "documento1.pdf"
+   ],
+   "a": 0,
+   "exp": "Nomes claros dizem o assunto e a data, sem depender da memória de quem criou."
+  },
+  {
+   "id": "i-arq-10",
+   "tema": "computador",
+   "d": 1,
+   "q": "Ao usar Ctrl + C em um texto, onde ele fica guardado temporariamente?",
+   "o": [
+    "Na área de transferência",
+    "Na lixeira",
+    "No antivírus",
+    "No painel de controle"
+   ],
+   "a": 0,
+   "exp": "A área de transferência guarda o que foi copiado ou recortado até você colar."
+  },
+  {
+   "id": "i-arq-13",
+   "tema": "computador",
+   "d": 1,
+   "q": "Como abrir o Painel de Controle usando o teclado?",
+   "o": [
+    "Ctrl + P",
+    "Alt + F4",
+    "Ctrl + Z",
+    "Win + S e pesquisar por Painel de Controle"
+   ],
+   "a": 3,
+   "exp": "A tecla Windows + S abre a busca, onde você digita o nome do que quer abrir."
+  },
+  {
+   "id": "i-arq-14",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual destas tarefas é feita no Painel de Controle?",
+   "o": [
+    "Desinstalar um programa que não é mais usado",
+    "Escrever uma carta formal",
+    "Calcular a média de notas",
+    "Montar uma apresentação de slides"
+   ],
+   "a": 0,
+   "exp": "No Painel de Controle ficam programas instalados, energia, impressoras, contas de usuário e som."
+  },
+  {
+   "id": "i-arq-15",
+   "tema": "computador",
+   "d": 2,
+   "q": "Onde você vê informações básicas do computador, como memória RAM e processador?",
+   "o": [
+    "Na lixeira",
+    "Nas informações do sistema, no Painel de Controle",
+    "No leitor de PDF",
+    "No compactador de arquivos"
+   ],
+   "a": 1,
+   "exp": "As informações básicas do computador ficam na área de Sistema do Painel de Controle."
+  },
+  {
+   "id": "i-uti-1",
+   "tema": "computador",
+   "d": 1,
+   "q": "Para que serve um leitor de PDF (como o Adobe Reader ou o Edge)?",
+   "o": [
+    "Compactar arquivos",
+    "Remover vírus",
+    "Abrir e ler arquivos PDF",
+    "Editar planilhas"
+   ],
+   "a": 2,
+   "exp": "O PDF mantém a aparência do documento em qualquer computador; o leitor serve para abri-lo."
+  },
+  {
+   "id": "i-uti-2",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual é a função de um antivírus (como o Windows Defender)?",
+   "o": [
+    "Compactar arquivos",
+    "Tocar vídeos",
+    "Navegar na internet",
+    "Proteger o computador contra vírus e outras ameaças"
+   ],
+   "a": 3,
+   "exp": "O antivírus detecta e remove programas maliciosos."
+  },
+  {
+   "id": "i-uti-3",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual programa é usado para compactar arquivos em .zip ou .rar?",
+   "o": [
+    "WinRAR ou 7-Zip",
+    "VLC",
+    "Windows Defender",
+    "Google Chrome"
+   ],
+   "a": 0,
+   "exp": "WinRAR e 7-Zip são compactadores: reduzem o tamanho e juntam vários arquivos em um."
+  },
+  {
+   "id": "i-uti-4",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual programa serve para tocar áudio e vídeo?",
+   "o": [
+    "WinRAR",
+    "VLC",
+    "Adobe Reader",
+    "Windows Defender"
+   ],
+   "a": 1,
+   "exp": "VLC e Windows Media Player são reprodutores de mídia."
+  },
+  {
+   "id": "i-uti-5",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual destes programas é um navegador de internet?",
+   "o": [
+    "WinRAR",
+    "Windows Defender",
+    "Mozilla Firefox",
+    "Adobe Reader"
+   ],
+   "a": 2,
+   "exp": "Edge, Chrome e Firefox são navegadores: servem para acessar sites."
+  },
+  {
+   "id": "i-uti-6",
+   "tema": "computador",
+   "d": 2,
+   "q": "Por que é útil compactar arquivos antes de enviá-los por e-mail?",
+   "o": [
+    "Deixa o e-mail mais bonito",
+    "Protege o e-mail contra vírus",
+    "Faz o e-mail chegar antes",
+    "Reduz o tamanho e junta vários arquivos em um só anexo"
+   ],
+   "a": 3,
+   "exp": "Compactar economiza espaço e evita anexar vários arquivos separados."
+  },
+  {
+   "id": "i-net-1",
+   "tema": "internet",
+   "d": 1,
+   "q": "O que é o domínio de um site?",
+   "o": [
+    "O tipo de conexão do computador",
+    "O nome do endereço do site, como senac.br",
+    "A senha do site",
+    "O navegador usado"
+   ],
+   "a": 1,
+   "exp": "O domínio é o nome que identifica um site na internet."
+  },
+  {
+   "id": "i-net-3",
+   "tema": "internet",
+   "d": 1,
+   "q": "Qual destas é uma forma de conexão com a internet?",
+   "o": [
+    "Compactador",
+    "Painel de Controle",
+    "Leitor de PDF",
+    "Fibra óptica"
+   ],
+   "a": 3,
+   "exp": "Fibra óptica, cabo, rádio e dados móveis são formas de conexão."
+  },
+  {
+   "id": "i-net-4",
+   "tema": "internet",
+   "d": 1,
+   "q": "Trazer um arquivo da internet para o seu computador chama-se:",
+   "o": [
+    "Download",
+    "Upload",
+    "Backup",
+    "Formatação"
+   ],
+   "a": 0,
+   "exp": "Download é baixar; upload é enviar um arquivo do seu computador para a internet."
+  },
+  {
+   "id": "i-net-5",
+   "tema": "internet",
+   "d": 1,
+   "q": "Enviar um arquivo do seu computador para a internet, como anexar um trabalho em um site, chama-se:",
+   "o": [
+    "Download",
+    "Upload",
+    "Compactação",
+    "Digitalização"
+   ],
+   "a": 1,
+   "exp": "Upload é 'subir' um arquivo; o contrário de download."
+  },
+  {
+   "id": "i-net-6",
+   "tema": "internet",
+   "d": 1,
+   "q": "Qual equipamento distribui o sinal de internet para vários aparelhos de uma casa ou empresa?",
+   "o": [
+    "Nobreak",
+    "Scanner",
+    "Roteador",
+    "Webcam"
+   ],
+   "a": 2,
+   "exp": "O roteador (router) conecta a rede local à internet e divide o sinal entre os dispositivos."
+  },
+  {
+   "id": "i-net-7",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual é uma boa prática ao pesquisar informações na internet?",
+   "o": [
+    "Confiar sempre no primeiro resultado",
+    "Copiar o texto sem ler",
+    "Usar apenas sites que você nunca ouviu falar",
+    "Conferir a fonte e comparar com outros sites confiáveis"
+   ],
+   "a": 3,
+   "exp": "Nem tudo que está na internet é verdadeiro; checar a fonte evita erros."
+  },
+  {
+   "id": "i-net-9",
+   "tema": "internet",
+   "d": 3,
+   "q": "Qual rede de computadores deu origem à internet, criada no fim dos anos 1960?",
+   "o": [
+    "WhatsApp",
+    "ARPANET",
+    "Windows",
+    "Ethernet"
+   ],
+   "a": 1,
+   "exp": "A ARPANET, criada nos EUA em 1969, foi a precursora da internet."
+  },
+  {
+   "id": "i-seg-1",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Qual destas senhas é a mais segura?",
+   "o": [
+    "123456",
+    "Mx7#pQ2!vL9",
+    "senha",
+    "seunome123"
+   ],
+   "a": 1,
+   "exp": "Senhas fortes misturam letras maiúsculas e minúsculas, números e símbolos, sem dados pessoais."
+  },
+  {
+   "id": "i-seg-2",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "O que é phishing?",
+   "o": [
+    "Um tipo de antivírus",
+    "Um programa para editar fotos",
+    "Um golpe que usa mensagens falsas para roubar dados da pessoa",
+    "Uma rede social"
+   ],
+   "a": 2,
+   "exp": "No phishing, o golpista se passa por uma empresa ou pessoa para enganar você e pegar senhas ou dados."
+  },
+  {
+   "id": "i-seg-3",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Você recebe um e-mail dizendo que ganhou um prêmio e pedindo CPF e senha. O que fazer?",
+   "o": [
+    "Responder com os dados para receber o prêmio",
+    "Encaminhar para todos os contatos",
+    "Clicar no link para conferir",
+    "Não responder, não clicar em links e denunciar como spam"
+   ],
+   "a": 3,
+   "exp": "Mensagens assim são golpes clássicos. O correto é não interagir e denunciar."
+  },
+  {
+   "id": "i-seg-5",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Vírus, spyware e ransomware são exemplos de:",
+   "o": [
+    "Sistemas operacionais",
+    "Malwares (softwares maliciosos)",
+    "Periféricos",
+    "Navegadores"
+   ],
+   "a": 1,
+   "exp": "Malware é qualquer software criado para causar dano ou roubar informações."
+  },
+  {
+   "id": "i-seg-6",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "O que é um backup?",
+   "o": [
+    "Um programa que deixa o PC mais rápido",
+    "Uma senha extra",
+    "Uma cópia de segurança dos arquivos",
+    "Um tipo de vírus"
+   ],
+   "a": 2,
+   "exp": "O backup permite recuperar arquivos em caso de perda, falha ou ataque."
+  },
+  {
+   "id": "i-seg-8",
+   "tema": "seguranca",
+   "d": 3,
+   "q": "Qual é a função do firewall?",
+   "o": [
+    "Filtrar o tráfego de rede, bloqueando acessos não autorizados",
+    "Compactar arquivos",
+    "Aumentar a memória RAM",
+    "Criar backups automáticos"
+   ],
+   "a": 0,
+   "exp": "O firewall funciona como um porteiro entre o computador (ou a rede) e a internet."
+  },
+  {
+   "id": "i-seg-9",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Ao usar um computador compartilhado, o que fazer ao terminar de acessar seu e-mail?",
+   "o": [
+    "Deixar aberta para a próxima pessoa",
+    "Sair da conta (fazer logout)",
+    "Salvar a senha no navegador",
+    "Desligar só o monitor"
+   ],
+   "a": 1,
+   "exp": "Sair da conta impede que outra pessoa veja ou use seus dados."
+  },
+  {
+   "id": "i-seg-10",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Se você presenciar cyberbullying na internet, qual atitude é a mais adequada?",
+   "o": [
+    "Compartilhar para todos verem",
+    "Ignorar sempre",
+    "Responder com mais ofensas",
+    "Não compartilhar, apoiar a vítima e denunciar"
+   ],
+   "a": 3,
+   "exp": "Boas práticas virtuais incluem respeito, apoio à vítima e uso dos canais de denúncia."
+  },
+  {
+   "id": "i-hw-1",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual destes é um periférico de ENTRADA?",
+   "o": [
+    "Monitor",
+    "Caixa de som",
+    "Impressora",
+    "Teclado"
+   ],
+   "a": 3,
+   "exp": "Periféricos de entrada enviam informações ao computador: teclado, mouse, scanner, webcam e microfone."
+  },
+  {
+   "id": "i-hw-2",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual destes é um periférico de SAÍDA?",
+   "o": [
+    "Monitor",
+    "Teclado",
+    "Mouse",
+    "Scanner"
+   ],
+   "a": 0,
+   "exp": "Periféricos de saída mostram ou entregam o resultado: monitor, impressora, caixas de som e projetor."
+  },
+  {
+   "id": "i-hw-3",
+   "tema": "computador",
+   "d": 1,
+   "q": "Qual periférico transforma um documento de papel em imagem digital?",
+   "o": [
+    "Impressora",
+    "Scanner",
+    "Nobreak",
+    "Fone de ouvido"
+   ],
+   "a": 1,
+   "exp": "O scanner (digitalizador) captura o papel e gera um arquivo digital."
+  },
+  {
+   "id": "i-hw-4",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual equipamento mantém o computador ligado por alguns minutos quando falta energia?",
+   "o": [
+    "Mouse",
+    "Webcam",
+    "Nobreak",
+    "Projetor"
+   ],
+   "a": 2,
+   "exp": "O nobreak tem bateria: dá tempo de salvar o trabalho e desligar com segurança."
+  },
+  {
+   "id": "i-hw-5",
+   "tema": "computador",
+   "d": 1,
+   "q": "O que é a memória RAM?",
+   "o": [
+    "O lugar onde os arquivos ficam guardados para sempre",
+    "A tela do computador",
+    "O processador",
+    "A memória temporária usada pelos programas enquanto o computador está ligado"
+   ],
+   "a": 3,
+   "exp": "A RAM é rápida e temporária: guarda o que está sendo usado agora. Ao desligar, ela é esvaziada."
+  },
+  {
+   "id": "i-hw-6",
+   "tema": "computador",
+   "d": 1,
+   "q": "O que é o processador (CPU)?",
+   "o": [
+    "O componente que executa as instruções e cálculos do computador",
+    "O dispositivo que guarda os arquivos",
+    "A caixa de som",
+    "O programa de e-mail"
+   ],
+   "a": 0,
+   "exp": "O processador é considerado o 'cérebro' do computador."
+  },
+  {
+   "id": "i-hw-7",
+   "tema": "computador",
+   "d": 1,
+   "q": "Onde os arquivos ficam guardados permanentemente no computador?",
+   "o": [
+    "Na memória RAM",
+    "No HD ou SSD",
+    "No mouse",
+    "Na placa de rede"
+   ],
+   "a": 1,
+   "exp": "HD e SSD são dispositivos de armazenamento; os arquivos permanecem mesmo com o computador desligado."
+  },
+  {
+   "id": "i-hw-9",
+   "tema": "computador",
+   "d": 2,
+   "q": "Bluetooth e Wi-Fi são tecnologias de comunicação:",
+   "o": [
+    "Por cabo",
+    "Somente por infravermelho",
+    "Que exigem pen drive",
+    "Sem fio"
+   ],
+   "a": 3,
+   "exp": "Ambas transmitem dados sem cabos: Bluetooth a curtas distâncias e Wi-Fi para redes locais."
+  },
+  {
+   "id": "i-hw-10",
+   "tema": "computador",
+   "d": 2,
+   "q": "O que é um driver?",
+   "o": [
+    "Um tipo de vírus",
+    "Um programa que permite ao sistema operacional se comunicar com um dispositivo",
+    "Um cabo de rede",
+    "Uma pasta do Windows"
+   ],
+   "a": 1,
+   "exp": "Sem o driver correto, dispositivos como impressoras e placas de vídeo podem não funcionar."
+  },
+  {
+   "id": "i-hw-11",
+   "tema": "computador",
+   "d": 2,
+   "q": "Você conectou uma impressora nova e o computador não a reconhece. Qual é uma causa comum?",
+   "o": [
+    "O antivírus está ativado",
+    "A memória RAM é grande demais",
+    "O driver da impressora não está instalado",
+    "O navegador está desatualizado"
+   ],
+   "a": 2,
+   "exp": "Instalar (ou atualizar) o driver costuma resolver o problema."
+  },
+  {
+   "id": "i-hw-13",
+   "tema": "computador",
+   "d": 3,
+   "q": "O que é a BIOS?",
+   "o": [
+    "Um firmware que inicializa o hardware quando o computador é ligado",
+    "Um antivírus",
+    "Um tipo de planilha",
+    "Um navegador"
+   ],
+   "a": 0,
+   "exp": "A BIOS testa e prepara o hardware antes de o sistema operacional ser carregado."
+  },
+  {
+   "id": "i-hw-14",
+   "tema": "computador",
+   "d": 1,
+   "q": "Para que serve um projetor multimídia?",
+   "o": [
+    "Digitalizar documentos",
+    "Projetar a imagem do computador em uma tela ou parede",
+    "Guardar backups",
+    "Proteger contra quedas de energia"
+   ],
+   "a": 1,
+   "exp": "É muito usado em aulas e apresentações."
+  },
+  {
+   "id": "i-em-1",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual é a diferença entre arquivar e excluir um e-mail?",
+   "o": [
+    "Arquivar tira da caixa de entrada mas mantém guardado; excluir manda para a lixeira",
+    "Não há diferença",
+    "Arquivar apaga para sempre",
+    "Excluir guarda o e-mail em uma pasta secreta"
+   ],
+   "a": 0,
+   "exp": "Arquivar organiza a caixa de entrada sem perder a mensagem; ela ainda pode ser encontrada na busca."
+  },
+  {
+   "id": "i-em-2",
+   "tema": "internet",
+   "d": 1,
+   "q": "Para que serve um grupo de contatos?",
+   "o": [
+    "Bloquear remetentes",
+    "Enviar um e-mail para várias pessoas de uma vez",
+    "Guardar senhas",
+    "Compactar anexos"
+   ],
+   "a": 1,
+   "exp": "Em vez de digitar cada endereço, você usa o nome do grupo."
+  },
+  {
+   "id": "i-em-3",
+   "tema": "internet",
+   "d": 2,
+   "q": "O que acontece quando você convida alguém para um evento pela agenda?",
+   "o": [
+    "O evento é excluído",
+    "A pessoa ganha acesso às suas senhas",
+    "A pessoa recebe o convite e pode aceitar ou recusar",
+    "Nada, o convite não chega"
+   ],
+   "a": 2,
+   "exp": "O convite chega por e-mail e o evento pode aparecer na agenda da pessoa."
+  },
+  {
+   "id": "i-em-4",
+   "tema": "internet",
+   "d": 1,
+   "q": "Qual campo do e-mail profissional nunca deve ficar vazio?",
+   "o": [
+    "A assinatura",
+    "O campo de anexos",
+    "As iniciais do nome",
+    "O assunto"
+   ],
+   "a": 3,
+   "exp": "O assunto diz do que se trata a mensagem e ajuda o destinatário a priorizar."
+  },
+  {
+   "id": "i-em-6",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual é o tamanho recomendado para o corpo de um e-mail profissional objetivo?",
+   "o": [
+    "Mais de 3 páginas",
+    "De 3 a 5 linhas",
+    "Uma única palavra",
+    "Somente o assunto"
+   ],
+   "a": 1,
+   "exp": "Mensagens curtas e claras são lidas e respondidas com mais facilidade."
+  },
+  {
+   "id": "i-em-7",
+   "tema": "internet",
+   "d": 2,
+   "q": "Onde se cria uma assinatura de e-mail?",
+   "o": [
+    "Na lixeira",
+    "No campo Para",
+    "Em Configurações, na opção Assinatura",
+    "Na agenda"
+   ],
+   "a": 2,
+   "exp": "A assinatura inclui nome, contato e uma frase profissional e é inserida automaticamente."
+  },
+  {
+   "id": "i-em-8",
+   "tema": "internet",
+   "d": 2,
+   "q": "No Gmail, o que são os marcadores?",
+   "o": [
+    "Anexos protegidos por senha",
+    "Contatos bloqueados",
+    "Mensagens excluídas",
+    "Rótulos usados para organizar e-mails por assunto"
+   ],
+   "a": 3,
+   "exp": "Marcadores (etiquetas) ajudam a agrupar e localizar mensagens."
+  },
+  {
+   "id": "i-em-9",
+   "tema": "internet",
+   "d": 2,
+   "q": "Para que servem os filtros no e-mail?",
+   "o": [
+    "Aplicar regras automáticas a mensagens que atendem a um critério",
+    "Apagar a conta",
+    "Trocar a senha",
+    "Aumentar o espaço de armazenamento"
+   ],
+   "a": 0,
+   "exp": "Com um filtro, mensagens de certo remetente podem ser marcadas, arquivadas ou movidas sozinhas."
+  },
+  {
+   "id": "i-em-10",
+   "tema": "internet",
+   "d": 1,
+   "q": "O botão 'Denunciar spam' serve para:",
+   "o": [
+    "Marcar mensagens indesejadas ou golpes e enviá-las para a pasta de spam",
+    "Responder rápido ao remetente",
+    "Arquivar o e-mail para ler depois",
+    "Aumentar a prioridade da mensagem"
+   ],
+   "a": 0,
+   "exp": "Denunciar ensina o provedor a reconhecer mensagens suspeitas."
+  },
+  {
+   "id": "i-em-11",
+   "tema": "internet",
+   "d": 3,
+   "q": "No Gmail, o que faz a função Soneca (snooze)?",
+   "o": [
+    "Exclui o e-mail depois de 30 dias",
+    "Adia o e-mail para reaparecer na caixa de entrada na data e hora escolhidas",
+    "Envia a resposta automaticamente",
+    "Bloqueia o remetente"
+   ],
+   "a": 1,
+   "exp": "É útil para lembrar de responder mais tarde."
+  },
+  {
+   "id": "i-em-13",
+   "tema": "internet",
+   "d": 2,
+   "q": "Sincronizar e-mail e agenda com o celular significa:",
+   "o": [
+    "Apagar tudo do computador",
+    "Enviar uma cópia para o antivírus",
+    "Compactar os e-mails",
+    "Ver as mesmas informações, sempre atualizadas, no celular e no computador"
+   ],
+   "a": 3,
+   "exp": "Uma alteração em um dispositivo aparece nos demais."
+  },
+  {
+   "id": "i-nv-1",
+   "tema": "internet",
+   "d": 1,
+   "q": "O que é a 'nuvem' na informática?",
+   "o": [
+    "Armazenamento e serviços na internet, acessíveis de qualquer lugar",
+    "Um tipo de vírus",
+    "Uma peça do computador",
+    "Um programa de desenho"
+   ],
+   "a": 0,
+   "exp": "Na nuvem, arquivos ficam em servidores na internet, como no Google Drive."
+  },
+  {
+   "id": "i-nv-2",
+   "tema": "internet",
+   "d": 1,
+   "q": "Qual é uma vantagem de guardar arquivos no Google Drive?",
+   "o": [
+    "Deixa o computador mais rápido",
+    "Acessar de qualquer dispositivo e não perder tudo se o computador quebrar",
+    "Dispensa o uso de senha",
+    "Impede que outras pessoas vejam qualquer arquivo"
+   ],
+   "a": 1,
+   "exp": "O Drive guarda os arquivos na internet, longe de falhas do seu computador."
+  },
+  {
+   "id": "i-nv-3",
+   "tema": "internet",
+   "d": 2,
+   "q": "Como duas pessoas editam o mesmo Google Docs ao mesmo tempo?",
+   "o": [
+    "Enviando o arquivo por pen drive",
+    "Imprimindo e digitalizando",
+    "Compartilhando o arquivo e dando a permissão de editor",
+    "Não é possível"
+   ],
+   "a": 2,
+   "exp": "No botão Compartilhar você escolhe quem acessa e o que a pessoa pode fazer."
+  },
+  {
+   "id": "i-nv-4",
+   "tema": "internet",
+   "d": 2,
+   "q": "No compartilhamento do Drive, qual permissão permite apenas ler, sem alterar o arquivo?",
+   "o": [
+    "Editor",
+    "Proprietário",
+    "Administrador",
+    "Leitor"
+   ],
+   "a": 3,
+   "exp": "Leitor visualiza; Comentarista comenta; Editor altera."
+  },
+  {
+   "id": "i-nv-5",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual ferramenta do Google cria formulários e pesquisas, e reúne as respostas em uma planilha?",
+   "o": [
+    "Google Forms",
+    "Google Agenda",
+    "Google Apresentações",
+    "Google Drive"
+   ],
+   "a": 0,
+   "exp": "No Forms você monta perguntas e vê as respostas organizadas, inclusive em planilha."
+  },
+  {
+   "id": "i-nv-6",
+   "tema": "internet",
+   "d": 2,
+   "q": "Como exportar um Google Docs como PDF?",
+   "o": [
+    "Editar > Copiar como PDF",
+    "Arquivo > Fazer download > Documento PDF",
+    "Inserir > PDF",
+    "Não é possível exportar"
+   ],
+   "a": 1,
+   "exp": "O download em PDF preserva a aparência do documento para envio ou impressão."
+  },
+  {
+   "id": "i-nv-7",
+   "tema": "internet",
+   "d": 3,
+   "q": "Para que serve o histórico de versões de um documento na nuvem?",
+   "o": [
+    "Aumentar o tamanho da fonte",
+    "Bloquear a edição por outras pessoas",
+    "Ver e restaurar versões anteriores do arquivo",
+    "Converter o arquivo para Word"
+   ],
+   "a": 2,
+   "exp": "Se alguém apagou algo por engano, é possível voltar a uma versão anterior."
+  },
+  {
+   "id": "i-nv-9",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual é a melhor forma de organizar os arquivos de um projeto em grupo no Drive?",
+   "o": [
+    "Criar uma pasta do projeto, dividir por assunto e compartilhar a pasta",
+    "Deixar todos os arquivos soltos",
+    "Enviar cada arquivo por e-mail",
+    "Salvar tudo com o mesmo nome"
+   ],
+   "a": 0,
+   "exp": "Uma pasta compartilhada mantém todos com acesso ao mesmo material atualizado."
+  },
+  {
+   "id": "i-pl-1",
+   "tema": "excel",
+   "d": 1,
+   "q": "Toda fórmula em uma planilha começa com qual símbolo?",
+   "o": [
+    "=",
+    "#",
+    "@",
+    "&"
+   ],
+   "a": 0,
+   "exp": "O sinal de igual avisa que o que vem depois é um cálculo, não um texto."
+  },
+  {
+   "id": "i-pl-2",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual função soma os valores de um intervalo?",
+   "o": [
+    "=MÉDIA",
+    "=SOMA",
+    "=MÁXIMO",
+    "=MÍNIMO"
+   ],
+   "a": 1,
+   "exp": "=SOMA(B2:B9) soma todas as células de B2 até B9."
+  },
+  {
+   "id": "i-pl-3",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual função calcula a média?",
+   "o": [
+    "=SOMA",
+    "=MAIOR",
+    "=MÉDIA",
+    "=CONT.NÚM"
+   ],
+   "a": 2,
+   "exp": "=MÉDIA(B2:B9) soma os valores e divide pela quantidade."
+  },
+  {
+   "id": "i-pl-4",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual função encontra o MAIOR valor de um intervalo?",
+   "o": [
+    "=MÍNIMO",
+    "=SOMA",
+    "=MÉDIA",
+    "=MÁXIMO"
+   ],
+   "a": 3,
+   "exp": "=MÁXIMO(B2:B9) devolve o maior número do intervalo."
+  },
+  {
+   "id": "i-pl-5",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual função encontra o MENOR valor de um intervalo?",
+   "o": [
+    "=MÍNIMO",
+    "=MÁXIMO",
+    "=SOMA",
+    "=MÉDIA"
+   ],
+   "a": 0,
+   "exp": "=MÍNIMO(B2:B9) devolve o menor número do intervalo."
+  },
+  {
+   "id": "i-pl-6",
+   "tema": "excel",
+   "d": 1,
+   "q": "O que significa o intervalo B2:B9?",
+   "o": [
+    "Somente B2 e B9",
+    "De B2 até B9",
+    "B2 multiplicado por B9",
+    "Da coluna B2 até a coluna 9"
+   ],
+   "a": 1,
+   "exp": "Os dois pontos ( : ) significam 'até': todas as células de B2 a B9."
+  },
+  {
+   "id": "i-pl-7",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual função conta quantos NÚMEROS existem em um intervalo?",
+   "o": [
+    "=SOMA",
+    "=MAIOR",
+    "=CONT.NÚM",
+    "=SE"
+   ],
+   "a": 2,
+   "exp": "=CONT.NÚM(C2:C9) conta as células que contêm números."
+  },
+  {
+   "id": "i-pl-8",
+   "tema": "excel",
+   "d": 2,
+   "q": "Como achar o SEGUNDO maior valor de B2:B9?",
+   "o": [
+    "=MÁXIMO(B2:B9;2)",
+    "=MÉDIA(B2:B9;2)",
+    "=SOMA(B2:B9;2)",
+    "=MAIOR(B2:B9;2)"
+   ],
+   "a": 3,
+   "exp": "Em MAIOR(intervalo;k), o k escolhe a posição: 2 é o segundo maior."
+  },
+  {
+   "id": "i-pl-9",
+   "tema": "excel",
+   "d": 3,
+   "q": "Como achar o TERCEIRO menor valor de B2:B9?",
+   "o": [
+    "=MENOR(B2:B9;3)",
+    "=MÍNIMO(B2:B9;3)",
+    "=MENOR(3;B2:B9)",
+    "=MAIOR(B2:B9;3)"
+   ],
+   "a": 0,
+   "exp": "MENOR(intervalo;k) devolve o k-ésimo menor valor."
+  },
+  {
+   "id": "i-pl-10",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual é a diferença entre MÁXIMO e MAIOR?",
+   "o": [
+    "MÁXIMO dá o maior valor; MAIOR dá o k-ésimo maior (2º, 3º…)",
+    "Não há diferença",
+    "MÁXIMO soma e MAIOR multiplica",
+    "MAIOR só funciona com texto"
+   ],
+   "a": 0,
+   "exp": "Com MAIOR você escolhe a posição no ranking; com MÁXIMO só existe o primeiro lugar."
+  },
+  {
+   "id": "i-pl-11",
+   "tema": "excel",
+   "d": 2,
+   "q": "Quais são as três partes da função SE?",
+   "o": [
+    "Início; meio; fim",
+    "Condição; se verdadeiro; se falso",
+    "Soma; média; máximo",
+    "Coluna; linha; célula"
+   ],
+   "a": 1,
+   "exp": "=SE(condição; valor se verdadeiro; valor se falso)."
+  },
+  {
+   "id": "i-pl-12",
+   "tema": "excel",
+   "d": 2,
+   "q": "Em uma fórmula com SE, como escrever um texto no resultado?",
+   "o": [
+    "Sem nada, como Meta batida",
+    "Entre colchetes",
+    "Entre aspas, como \"Meta batida\"",
+    "Entre parênteses sem aspas"
+   ],
+   "a": 2,
+   "exp": "Textos em fórmulas sempre vão entre aspas."
+  },
+  {
+   "id": "i-pl-13",
+   "tema": "excel",
+   "d": 3,
+   "q": "Se B2 vale 120, o que =SE(B2>=100;\"OK\";\"Rever\") mostra?",
+   "o": [
+    "Rever",
+    "120",
+    "Erro",
+    "OK"
+   ],
+   "a": 3,
+   "exp": "120 é maior ou igual a 100, então a condição é verdadeira e aparece OK."
+  },
+  {
+   "id": "i-pl-14",
+   "tema": "excel",
+   "d": 2,
+   "q": "O que significa o símbolo <> em uma fórmula?",
+   "o": [
+    "Diferente de",
+    "Menor ou igual a",
+    "Maior que",
+    "Igual a"
+   ],
+   "a": 0,
+   "exp": "Ex.: =SE(A2<>\"Pago\";\"Cobrar\";\"OK\") testa se A2 é diferente de Pago."
+  },
+  {
+   "id": "i-pl-15",
+   "tema": "excel",
+   "d": 3,
+   "q": "Qual função conta quantas células atendem a UMA condição?",
+   "o": [
+    "=CONT.NÚM",
+    "=CONT.SE",
+    "=SOMASE",
+    "=SE"
+   ],
+   "a": 1,
+   "exp": "=CONT.SE(E2:E9;\"Meta batida\") conta quantas vezes a condição aparece."
+  },
+  {
+   "id": "i-pl-16",
+   "tema": "excel",
+   "d": 3,
+   "q": "Quantos argumentos (partes) tem a função SOMASE?",
+   "o": [
+    "Um só",
+    "Dois: início e fim",
+    "Três: onde olhar; a condição; o que somar",
+    "Quatro"
+   ],
+   "a": 2,
+   "exp": "=SOMASE(B2:B9;\"Perfumaria\";C2:C9) olha B, testa a condição e soma C."
+  },
+  {
+   "id": "i-pl-17",
+   "tema": "excel",
+   "d": 3,
+   "q": "Qual fórmula conta quantos valores de B2:B9 passam de 20000?",
+   "o": [
+    "=SOMA(B2:B9;>20000)",
+    "=CONT.NÚM(B2:B9>20000)",
+    "=MAIOR(B2:B9;20000)",
+    "=CONT.SE(B2:B9;\">20000\")"
+   ],
+   "a": 3,
+   "exp": "A condição vai entre aspas: \">20000\"."
+  },
+  {
+   "id": "i-pl-18",
+   "tema": "excel",
+   "d": 1,
+   "q": "Como copiar uma fórmula para as linhas de baixo?",
+   "o": [
+    "Arrastando a alça de preenchimento",
+    "Digitando de novo em cada linha",
+    "Usando Ctrl + P",
+    "Excluindo a coluna"
+   ],
+   "a": 0,
+   "exp": "A alça é o quadradinho no canto da célula: ao arrastar, a fórmula é copiada e ajustada."
+  },
+  {
+   "id": "i-pl-19",
+   "tema": "excel",
+   "d": 1,
+   "q": "Para que serve o filtro em uma planilha?",
+   "o": [
+    "Apagar os dados repetidos",
+    "Mostrar só parte dos dados, sem apagar o resto",
+    "Somar os valores",
+    "Trocar a cor da tabela"
+   ],
+   "a": 1,
+   "exp": "O filtro esconde temporariamente as linhas que não atendem ao critério escolhido."
+  },
+  {
+   "id": "i-pl-20",
+   "tema": "excel",
+   "d": 1,
+   "q": "Qual é o resultado de =SOMA(A1:A5) se A1 a A5 valem 20, 35, 15, 40 e 30?",
+   "o": [
+    "120",
+    "150",
+    "28",
+    "140"
+   ],
+   "a": 3,
+   "exp": "20 + 35 + 15 + 40 + 30 = 140."
+  },
+  {
+   "id": "i-pl-21",
+   "tema": "excel",
+   "d": 2,
+   "q": "Com os valores 20, 35, 15, 40 e 30, qual é o resultado de =MÉDIA?",
+   "o": [
+    "28",
+    "35",
+    "140",
+    "30"
+   ],
+   "a": 0,
+   "exp": "A soma é 140 e há 5 valores: 140 ÷ 5 = 28."
+  },
+  {
+   "id": "i-pl-22",
+   "tema": "excel",
+   "d": 3,
+   "q": "Com os valores 20, 35, 15, 40 e 30, qual é o resultado de =MAIOR(A1:A5;2)?",
+   "o": [
+    "40",
+    "35",
+    "30",
+    "15"
+   ],
+   "a": 1,
+   "exp": "O maior é 40 e o segundo maior é 35."
+  },
+  {
+   "id": "i-pl-23",
+   "tema": "excel",
+   "d": 2,
+   "q": "Qual destas fórmulas está escrita corretamente?",
+   "o": [
+    "SOMA(B2:B6)",
+    "=SOMA(B2,B6)",
+    "=SOMA(B2:B6)",
+    "=SOMA B2:B6"
+   ],
+   "a": 2,
+   "exp": "Falta o = na primeira errada; com vírgula, =SOMA(B2,B6) somaria só B2 e B6 — para 'até', use dois pontos."
+  },
+  {
+   "id": "i-pl-24",
+   "tema": "excel",
+   "d": 2,
+   "q": "Uma loja vendeu 45, 60, 30, 55 e 40 pares de tênis. Qual é o total?",
+   "o": [
+    "220",
+    "240",
+    "46",
+    "230"
+   ],
+   "a": 3,
+   "exp": "45 + 60 + 30 + 55 + 40 = 230. A média seria 230 ÷ 5 = 46."
+  },
+  {
+   "id": "i-pl-25",
+   "tema": "excel",
+   "d": 1,
+   "q": "O técnico quer saber quem fez MAIS pontos na temporada. Qual função usar?",
+   "o": [
+    "=MÁXIMO",
+    "=MÍNIMO",
+    "=SOMA",
+    "=MÉDIA"
+   ],
+   "a": 0,
+   "exp": "Para achar o maior valor, use MÁXIMO."
+  },
+  {
+   "id": "i-pl-26",
+   "tema": "excel",
+   "d": 1,
+   "q": "A loja quer saber qual produto vendeu MENOS, para colocar em promoção. Qual função usar?",
+   "o": [
+    "=MÁXIMO",
+    "=MÍNIMO",
+    "=SOMA",
+    "=CONT.NÚM"
+   ],
+   "a": 1,
+   "exp": "Para achar o menor valor, use MÍNIMO."
+  },
+  {
+   "id": "i-pl-27",
+   "tema": "excel",
+   "d": 1,
+   "q": "Como mostrar valores com o símbolo de real (R$)?",
+   "o": [
+    "Inserir > Imagem",
+    "Revisão > Ortografia",
+    "Página Inicial > formato de Número > Moeda",
+    "Exibir > Zoom"
+   ],
+   "a": 2,
+   "exp": "O formato Moeda coloca o R$ e as casas decimais automaticamente."
+  },
+  {
+   "id": "i-pl-28",
+   "tema": "excel",
+   "d": 2,
+   "q": "Como ordenar uma tabela do maior para o menor valor?",
+   "o": [
+    "Inserir > Tabela",
+    "Arquivo > Imprimir",
+    "Exibir > Régua",
+    "Dados > Classificar, escolhendo a coluna e a ordem"
+   ],
+   "a": 3,
+   "exp": "Classificar reorganiza as linhas conforme a coluna escolhida."
+  },
+  {
+   "id": "i-ab-1",
+   "tema": "word",
+   "d": 1,
+   "q": "O que significa a sigla ABNT?",
+   "o": [
+    "Associação Brasileira de Notícias e Textos",
+    "Associação Brasileira de Normas Técnicas",
+    "Agência Brasileira de Negócios Tecnológicos",
+    "Academia Brasileira de Nomes e Títulos"
+   ],
+   "a": 1,
+   "exp": "A ABNT define padrões usados em trabalhos escolares, acadêmicos e profissionais."
+  },
+  {
+   "id": "i-ab-2",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual fonte e tamanho são usados no padrão ABNT?",
+   "o": [
+    "Comic Sans, tamanho 20",
+    "Qualquer fonte, tamanho 8",
+    "Arial ou Times New Roman, tamanho 12",
+    "Arial Black, tamanho 30"
+   ],
+   "a": 2,
+   "exp": "Fonte sóbria e legível, no tamanho 12."
+  },
+  {
+   "id": "i-ab-3",
+   "tema": "word",
+   "d": 2,
+   "q": "Quais são as margens do padrão ABNT?",
+   "o": [
+    "2 cm em todos os lados",
+    "3 cm em todos os lados",
+    "1 cm à esquerda e 5 cm à direita",
+    "3 cm à esquerda e no topo; 2 cm à direita e embaixo"
+   ],
+   "a": 3,
+   "exp": "Esquerda e superior: 3 cm. Direita e inferior: 2 cm."
+  },
+  {
+   "id": "i-ab-4",
+   "tema": "word",
+   "d": 1,
+   "q": "Qual é o espaçamento entre linhas no padrão ABNT?",
+   "o": [
+    "1,5",
+    "Simples (1,0)",
+    "3,0",
+    "0,5"
+   ],
+   "a": 0,
+   "exp": "Início > Espaçamento de Linha > 1,5."
+  },
+  {
+   "id": "i-ab-5",
+   "tema": "word",
+   "d": 2,
+   "q": "Qual é o recuo da primeira linha do parágrafo no padrão ABNT?",
+   "o": [
+    "0 cm",
+    "1,25 cm",
+    "5 cm",
+    "10 cm"
+   ],
+   "a": 1,
+   "exp": "Parágrafo > Especial > Primeira linha > 1,25 cm."
+  },
+  {
+   "id": "i-ab-7",
+   "tema": "word",
+   "d": 2,
+   "q": "Onde fica a numeração de páginas no padrão ABNT?",
+   "o": [
+    "No centro do rodapé",
+    "No canto inferior esquerdo",
+    "Não se numeram as páginas",
+    "No canto superior direito"
+   ],
+   "a": 3,
+   "exp": "No Word: Inserir > Número de Página > Início da Página."
+  },
+  {
+   "id": "i-ab-8",
+   "tema": "word",
+   "d": 3,
+   "q": "Onde configurar margens personalizadas no Word?",
+   "o": [
+    "Layout > Margens > Margens Personalizadas",
+    "Inserir > Margens",
+    "Exibir > Régua",
+    "Revisão > Margens"
+   ],
+   "a": 0,
+   "exp": "É pela guia Layout que se ajustam margens, orientação e tamanho da página."
+  },
+  {
+   "id": "i-ia-1",
+   "tema": "internet",
+   "d": 1,
+   "q": "Qual é o papel da IA ao produzir um texto de trabalho?",
+   "o": [
+    "Assistente: você revisa, edita e melhora o resultado",
+    "Substituta: basta copiar e entregar",
+    "Autora: você não precisa ler",
+    "Fiscal: ela corrige tudo sozinha"
+   ],
+   "a": 0,
+   "exp": "A IA ajuda, mas a responsabilidade pelo conteúdo final é sua."
+  },
+  {
+   "id": "i-ia-4",
+   "tema": "internet",
+   "d": 2,
+   "q": "O que NÃO deve ser colocado em um prompt de IA?",
+   "o": [
+    "O tema do texto",
+    "O número de parágrafos desejado",
+    "O nível de linguagem",
+    "Dados pessoais, como CPF e senha"
+   ],
+   "a": 3,
+   "exp": "Dados pessoais e senhas não devem ser digitados em ferramentas de IA."
+  },
+  {
+   "id": "i-ia-5",
+   "tema": "internet",
+   "d": 2,
+   "q": "Como dar crédito ao usar IA em um trabalho?",
+   "o": [
+    "Indicando que o texto foi gerado com auxílio de IA e editado pelo autor",
+    "Não é necessário indicar nada",
+    "Apagando a fonte",
+    "Dizendo que foi copiado de um colega"
+   ],
+   "a": 0,
+   "exp": "Transparência faz parte do uso ético da IA."
+  },
+  {
+   "id": "i-ia-6",
+   "tema": "internet",
+   "d": 1,
+   "q": "O que é um prompt?",
+   "o": [
+    "Um tipo de vírus",
+    "A instrução que você escreve para a IA",
+    "Uma peça do computador",
+    "Um programa antivírus"
+   ],
+   "a": 1,
+   "exp": "O prompt é o pedido feito à IA; quanto mais detalhado, melhor tende a ser o resultado."
+  },
+  {
+   "id": "i-ia-7",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual prompt tende a gerar o melhor resultado?",
+   "o": [
+    "\"Escreva sobre coisas.\"",
+    "\"Faça meu trabalho.\"",
+    "\"Escreva um texto de 4 parágrafos sobre profissões do futuro, com linguagem simples e exemplos do dia a dia.\"",
+    "\"Texto.\""
+   ],
+   "a": 2,
+   "exp": "Prompts com tema, tamanho, linguagem e exemplos orientam melhor a IA."
+  },
+  {
+   "id": "i-ia-8",
+   "tema": "internet",
+   "d": 1,
+   "q": "Qual destas é uma ferramenta de inteligência artificial?",
+   "o": [
+    "WinRAR",
+    "Painel de Controle",
+    "Lixeira",
+    "Gemini"
+   ],
+   "a": 3,
+   "exp": "ChatGPT, Copilot e Gemini são exemplos de IA que conversam e geram texto."
+  },
+  {
+   "id": "i-mk-1",
+   "tema": "internet",
+   "d": 2,
+   "q": "O que representa o funil de vendas?",
+   "o": [
+    "A lista de produtos em estoque",
+    "O layout de uma loja",
+    "A jornada do cliente, do primeiro contato até a compra",
+    "O caminho dos e-mails na caixa de entrada"
+   ],
+   "a": 2,
+   "exp": "O funil organiza as etapas em que o cliente descobre, considera e decide comprar."
+  },
+  {
+   "id": "i-mk-2",
+   "tema": "internet",
+   "d": 2,
+   "q": "O que é uma persona no marketing?",
+   "o": [
+    "O logotipo da empresa",
+    "O nome do dono da marca",
+    "Uma conta falsa em rede social",
+    "Uma representação semifictícia do cliente ideal, criada com base em dados"
+   ],
+   "a": 3,
+   "exp": "A persona ajuda a falar com o público certo: idade, interesses, dores e hábitos."
+  },
+  {
+   "id": "i-mk-3",
+   "tema": "internet",
+   "d": 2,
+   "q": "O que significa KPI?",
+   "o": [
+    "Indicador-chave de desempenho (Key Performance Indicator)",
+    "Uma conta de rede social",
+    "Um tipo de anúncio",
+    "Um formato de imagem"
+   ],
+   "a": 0,
+   "exp": "KPIs são números usados para medir se as metas estão sendo atingidas."
+  },
+  {
+   "id": "i-mk-4",
+   "tema": "internet",
+   "d": 3,
+   "q": "Em anúncios pagos, o que significa CPC?",
+   "o": [
+    "Custo por conteúdo",
+    "Custo por clique",
+    "Conteúdo pago criativo",
+    "Compra por cartão"
+   ],
+   "a": 1,
+   "exp": "No CPC você paga cada vez que alguém clica no anúncio."
+  },
+  {
+   "id": "i-mk-5",
+   "tema": "internet",
+   "d": 3,
+   "q": "Em anúncios pagos, o que significa CPM?",
+   "o": [
+    "Custo por mensagem",
+    "Cliente por mês",
+    "Custo por mil impressões",
+    "Conteúdo para mídia"
+   ],
+   "a": 2,
+   "exp": "No CPM você paga a cada mil vezes que o anúncio é exibido."
+  },
+  {
+   "id": "i-mk-6",
+   "tema": "internet",
+   "d": 3,
+   "q": "Em anúncios pagos, o que significa CPA?",
+   "o": [
+    "Compra por antecipação",
+    "Custo por anúncio",
+    "Conteúdo para audiência",
+    "Custo por aquisição (ação)"
+   ],
+   "a": 3,
+   "exp": "No CPA o custo está ligado a uma ação concreta, como uma venda ou cadastro."
+  },
+  {
+   "id": "i-mk-7",
+   "tema": "internet",
+   "d": 2,
+   "q": "O que é um lead?",
+   "o": [
+    "Uma pessoa interessada que deixou seus dados, como o e-mail",
+    "Um anúncio pago",
+    "Um tipo de rede social",
+    "Um erro na planilha"
+   ],
+   "a": 0,
+   "exp": "Leads são contatos com potencial de virar clientes."
+  },
+  {
+   "id": "i-mk-8",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual é o objetivo de uma landing page?",
+   "o": [
+    "Mostrar todos os produtos da loja",
+    "Levar o visitante a uma ação específica, como se cadastrar ou comprar",
+    "Guardar backups",
+    "Substituir o e-mail"
+   ],
+   "a": 1,
+   "exp": "A landing page é focada em uma única conversão."
+  },
+  {
+   "id": "i-mk-9",
+   "tema": "internet",
+   "d": 2,
+   "q": "No inbound marketing, a marca:",
+   "o": [
+    "Interrompe com propaganda o tempo todo",
+    "Evita divulgar conteúdo",
+    "Atrai o cliente com conteúdo relevante",
+    "Só compra anúncios"
+   ],
+   "a": 2,
+   "exp": "O inbound atrai por meio de conteúdo útil, em vez de interromper."
+  },
+  {
+   "id": "i-mk-10",
+   "tema": "internet",
+   "d": 2,
+   "q": "O que é o tom de voz de uma marca?",
+   "o": [
+    "A voz do locutor da rádio",
+    "O volume dos vídeos",
+    "O jeito como a marca se comunica: formal, divertido, próximo…",
+    "A cor do logotipo"
+   ],
+   "a": 2,
+   "exp": "O tom de voz deve ser coerente em todas as postagens."
+  },
+  {
+   "id": "i-mk-11",
+   "tema": "internet",
+   "d": 2,
+   "q": "Qual é a diferença entre divulgação orgânica e paga em redes sociais?",
+   "o": [
+    "Não há diferença",
+    "Orgânica é a única legal",
+    "Paga só funciona em e-mail",
+    "Orgânica não paga pelo alcance; paga usa anúncios"
+   ],
+   "a": 3,
+   "exp": "A divulgação paga usa anúncios para ampliar o alcance; a orgânica depende de postagens e do público."
+  },
+  {
+   "id": "i-mk-12",
+   "tema": "internet",
+   "d": 3,
+   "q": "O que é um concorrente direto?",
+   "o": [
+    "Quem vende um produto parecido para o mesmo público",
+    "Um cliente antigo",
+    "Um fornecedor",
+    "Uma rede social"
+   ],
+   "a": 0,
+   "exp": "O concorrente indireto resolve o mesmo problema de outra forma."
+  },
+  {
+   "id": "i-mk-13",
+   "tema": "internet",
+   "d": 2,
+   "q": "Para que serve um calendário de conteúdo?",
+   "o": [
+    "Registrar as senhas da equipe",
+    "Planejar o que e quando publicar",
+    "Calcular impostos",
+    "Guardar backups"
+   ],
+   "a": 1,
+   "exp": "Planejar evita improviso e mantém as postagens regulares."
+  },
+  {
+   "id": "i-mk-14",
+   "tema": "internet",
+   "d": 3,
+   "q": "O que são pilares de conteúdo?",
+   "o": [
+    "Os cabos de uma rede",
+    "As pastas do computador",
+    "Os grandes temas nos quais as postagens da marca se apoiam",
+    "As cores do logotipo"
+   ],
+   "a": 2,
+   "exp": "Pilares dão consistência: por exemplo, dicas, bastidores e depoimentos."
+  },
+  {
+   "id": "c5-lic-0",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do 7-Zip (compactador de arquivos)?",
+   "o": [
+    "Gratuito",
+    "Teste",
+    "Pago",
+    "Livre"
+   ],
+   "a": 3,
+   "exp": "Código aberto (licença LGPL). Pode instalar em quantos computadores quiser, inclusive em empresa."
+  },
+  {
+   "id": "c5-lic-1",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do VLC (reprodutor de áudio e vídeo)?",
+   "o": [
+    "Gratuito",
+    "Pago",
+    "Teste",
+    "Livre"
+   ],
+   "a": 3,
+   "exp": "Código aberto (licença GPL)."
+  },
+  {
+   "id": "c5-lic-2",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do LibreOffice (pacote de escritório)?",
+   "o": [
+    "Teste",
+    "Pago",
+    "Gratuito",
+    "Livre"
+   ],
+   "a": 3,
+   "exp": "Código aberto (licença MPL). Alternativa livre ao Microsoft 365."
+  },
+  {
+   "id": "c5-lic-3",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do Firefox (navegador)?",
+   "o": [
+    "Gratuito",
+    "Teste",
+    "Pago",
+    "Livre"
+   ],
+   "a": 3,
+   "exp": "Código aberto (licença MPL), mantido pela Fundação Mozilla."
+  },
+  {
+   "id": "c5-lic-4",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do Adobe Acrobat Reader (leitor de pdf)?",
+   "o": [
+    "Livre",
+    "Pago",
+    "Teste",
+    "Gratuito"
+   ],
+   "a": 3,
+   "exp": "Freeware: não paga, mas o código é fechado e a Adobe define as regras."
+  },
+  {
+   "id": "c5-lic-5",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do Google Chrome (navegador)?",
+   "o": [
+    "Livre",
+    "Pago",
+    "Teste",
+    "Gratuito"
+   ],
+   "a": 3,
+   "exp": "Freeware: grátis, de código fechado."
+  },
+  {
+   "id": "c5-lic-6",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do WinRAR (compactador de arquivos)?",
+   "o": [
+    "Livre",
+    "Pago",
+    "Gratuito",
+    "Teste"
+   ],
+   "a": 3,
+   "exp": "Shareware: 40 dias de teste; depois a licença pede compra."
+  },
+  {
+   "id": "c5-lic-7",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do Microsoft 365 (pacote de escritório)?",
+   "o": [
+    "Gratuito",
+    "Teste",
+    "Livre",
+    "Pago"
+   ],
+   "a": 3,
+   "exp": "Proprietário, por assinatura mensal ou anual."
+  },
+  {
+   "id": "c5-lic-8",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do Windows 11 (sistema operacional)?",
+   "o": [
+    "Livre",
+    "Gratuito",
+    "Teste",
+    "Pago"
+   ],
+   "a": 3,
+   "exp": "Proprietário. A licença vem com o computador (OEM) ou é comprada à parte."
+  },
+  {
+   "id": "c5-lic-9",
+   "tema": "computador",
+   "d": 2,
+   "q": "Qual é o tipo de licença do SumatraPDF (leitor de pdf)?",
+   "o": [
+    "Gratuito",
+    "Teste",
+    "Pago",
+    "Livre"
+   ],
+   "a": 3,
+   "exp": "Código aberto (licença GPL), leve e sem propaganda."
+  },
+  {
+   "id": "c5-sit-0",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Instalar no escritório um Office crackeado, baixado de um site de downloads.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 1,
+   "exp": "É pirataria. A Lei 9.609/1998, a Lei do Software, prevê detenção de 6 meses a 2 anos ou multa, além de indenização ao fabricante."
+  },
+  {
+   "id": "c5-sit-1",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Instalar o 7-Zip nos 10 computadores do Balanço Certo.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 0,
+   "exp": "A licença livre permite instalar em quantos computadores quiser, inclusive em empresa."
+  },
+  {
+   "id": "c5-sit-2",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Continuar usando o WinRAR depois dos 40 dias de teste, sem comprar.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 1,
+   "exp": "A licença de teste pede a compra. O certo é comprar ou trocar por um compactador livre, como o 7-Zip."
+  },
+  {
+   "id": "c5-sit-3",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Passar o instalador do Chrome para um colega pelo pendrive.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 0,
+   "exp": "O Chrome é gratuito. O mais seguro, ainda assim, é baixar do site oficial."
+  },
+  {
+   "id": "c5-sit-4",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Tirar o Windows de um computador velho da empresa e ativar em outro novo.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 2,
+   "exp": "Licença OEM fica presa ao computador em que veio. Licença de varejo, comprada à parte, pode ser transferida."
+  },
+  {
+   "id": "c5-sit-5",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Usar no escritório um programa grátis cuja licença diz: somente para uso pessoal.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 1,
+   "exp": "Gratuito não é livre para tudo. Uso em empresa precisa da versão comercial."
+  },
+  {
+   "id": "c5-sit-6",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Baixar o LibreOffice e instalar no computador da recepção.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 0,
+   "exp": "Software livre pode ser usado em empresa sem pagar."
+  },
+  {
+   "id": "c5-sit-7",
+   "tema": "computador",
+   "d": 2,
+   "q": "Pode ou não pode? Copiar a pasta de um programa pago de um computador para outro, sem comprar outra licença.",
+   "o": [
+    "Pode",
+    "Não pode",
+    "Depende"
+   ],
+   "a": 1,
+   "exp": "Cada instalação de programa pago precisa da sua licença."
+  },
+  {
+   "id": "c5-cha-0",
+   "tema": "computador",
+   "d": 2,
+   "q": "Chamado de Rosana, recepção: \"O WinRAR começou a mostrar todo dia: seu período de teste acabou, compre a licença.\" Qual é a causa?",
+   "o": [
+    "Vírus no computador",
+    "A licença de teste venceu",
+    "Falta atualizar o Windows"
+   ],
+   "a": 1,
+   "exp": "Solução: Comprar a licença ou trocar pelo 7-Zip, que é livre."
+  },
+  {
+   "id": "c5-cha-1",
+   "tema": "computador",
+   "d": 2,
+   "q": "Chamado de Marcos, contador: \"Instalei um leitor de PDF e agora o navegador abre numa página de pesquisa estranha.\" Qual é a causa?",
+   "o": [
+    "O instalador trouxe um programa de carona",
+    "A internet caiu",
+    "O leitor de PDF está desatualizado"
+   ],
+   "a": 0,
+   "exp": "Solução: Desinstalar a barra extra em Aplicativos instalados e voltar a página inicial."
+  },
+  {
+   "id": "c5-cha-2",
+   "tema": "computador",
+   "d": 2,
+   "q": "Chamado de Carla, financeiro: \"Apaguei a pasta do programa antigo de notas, mas o atalho continua no menu Iniciar e dá erro.\" Qual é a causa?",
+   "o": [
+    "O programa foi apagado, não desinstalado",
+    "O menu Iniciar está com defeito",
+    "Faltou reiniciar o roteador"
+   ],
+   "a": 0,
+   "exp": "Solução: Desinstalar pelo caminho certo ou pelo desinstalador do fabricante e apagar o atalho."
+  },
+  {
+   "id": "c5-cha-3",
+   "tema": "computador",
+   "d": 2,
+   "q": "Chamado de Jair, arquivo: \"O programa novo não instala: diz que não é compatível com este computador.\" Qual é a causa?",
+   "o": [
+    "O mouse está com problema",
+    "Programa de 64 bits num Windows de 32 bits",
+    "O antivírus está desligado"
+   ],
+   "a": 1,
+   "exp": "Solução: Conferir em Sistema, Sobre, o tipo de sistema e baixar a versão certa."
+  },
+  {
+   "id": "c5-cha-4",
+   "tema": "computador",
+   "d": 2,
+   "q": "Chamado de Dona Elza, sócia: \"Um amigo me passou um pendrive com o Office ativado de graça. Posso instalar em todos os computadores?\" Qual é a causa?",
+   "o": [
+    "É uma promoção da Microsoft",
+    "É software pirata",
+    "É um software livre"
+   ],
+   "a": 1,
+   "exp": "Solução: Não instalar; oferecer Microsoft 365 com licença ou o LibreOffice."
+  },
+  {
+   "id": "r2-ameaca-0",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? Os arquivos da recepção foram criptografados e aparece uma mensagem pedindo pagamento para devolvê-los.",
+   "o": [
+    "Worm",
+    "Cavalo de troia",
+    "Spyware",
+    "Ransomware"
+   ],
+   "a": 3,
+   "exp": "Ransomware sequestra os dados e cobra resgate. A melhor defesa é o backup."
+  },
+  {
+   "id": "r2-ameaca-1",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? Um programa baixado como \"planilha grátis\" instalou, escondido, um acesso para o atacante.",
+   "o": [
+    "Adware",
+    "Spyware",
+    "Ransomware",
+    "Cavalo de troia"
+   ],
+   "a": 3,
+   "exp": "Cavalo de troia parece útil, mas esconde algo malicioso dentro."
+  },
+  {
+   "id": "r2-ameaca-2",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? Sem ninguém clicar em nada, o malware pulou de computador em computador pela rede da clínica.",
+   "o": [
+    "Adware",
+    "Spyware",
+    "Cavalo de troia",
+    "Worm"
+   ],
+   "a": 3,
+   "exp": "Worm se espalha sozinho pela rede, sem precisar de um arquivo hospedeiro nem de ação do usuário."
+  },
+  {
+   "id": "r2-ameaca-3",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? Um programa registra tudo o que a pessoa digita e envia para o atacante, inclusive senhas.",
+   "o": [
+    "Cavalo de troia",
+    "Worm",
+    "Adware",
+    "Spyware"
+   ],
+   "a": 3,
+   "exp": "Spyware espiona e rouba informações sem o usuário perceber."
+  },
+  {
+   "id": "r2-ameaca-4",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? Propagandas aparecem sozinhas em qualquer site, e a página inicial do navegador mudou.",
+   "o": [
+    "Cavalo de troia",
+    "Spyware",
+    "Worm",
+    "Adware"
+   ],
+   "a": 3,
+   "exp": "Adware exibe anúncios indesejados, muitas vezes junto de programas gratuitos."
+  },
+  {
+   "id": "r2-ameaca-5",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? Um arquivo infectado foi aberto em um pen drive e o malware se anexou a outros arquivos do computador.",
+   "o": [
+    "Ransomware",
+    "Spyware",
+    "Adware",
+    "Vírus"
+   ],
+   "a": 3,
+   "exp": "Vírus precisa de um arquivo hospedeiro e de uma ação, como abrir o arquivo."
+  },
+  {
+   "id": "r2-ameaca-6",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? Um tipo de malware que só funciona porque o usuário aceitou instalar um \"limpador de computador\" falso.",
+   "o": [
+    "Worm",
+    "Spyware",
+    "Adware",
+    "Cavalo de troia"
+   ],
+   "a": 3,
+   "exp": "Engano na instalação é a marca do cavalo de troia."
+  },
+  {
+   "id": "r2-ameaca-7",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual ameaça é essa? A tela trava e aparece: \"seus arquivos foram bloqueados, pague em criptomoeda em 48 horas\".",
+   "o": [
+    "Spyware",
+    "Worm",
+    "Adware",
+    "Ransomware"
+   ],
+   "a": 3,
+   "exp": "Prazo, bloqueio e pagamento em criptomoeda: ransomware clássico."
+  },
+  {
+   "id": "r2-defesa-0",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? A clínica quer impedir que qualquer pessoa da internet acesse a rede onde ficam os prontuários.",
+   "o": [
+    "Senha forte e 2 etapas",
+    "Análise de logs",
+    "VPN",
+    "Firewall"
+   ],
+   "a": 3,
+   "exp": "O firewall filtra o que entra e sai, seguindo regras. O que não foi permitido é bloqueado."
+  },
+  {
+   "id": "r2-defesa-1",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? Um pen drive foi plugado e pode ter trazido um arquivo infectado. O que faz a varredura e coloca em quarentena?",
+   "o": [
+    "Senha forte e 2 etapas",
+    "Criptografia",
+    "Análise de logs",
+    "Antivírus"
+   ],
+   "a": 3,
+   "exp": "O antivírus compara arquivos com a base de ameaças e isola os suspeitos."
+  },
+  {
+   "id": "r2-defesa-2",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? Uma médica precisa acessar o servidor da clínica de dentro de um café, com Wi-Fi aberto.",
+   "o": [
+    "Análise de logs",
+    "Senha forte e 2 etapas",
+    "Criptografia",
+    "VPN"
+   ],
+   "a": 3,
+   "exp": "A VPN cria um túnel criptografado até a rede da clínica."
+  },
+  {
+   "id": "r2-defesa-3",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? Mesmo que roubem a senha de um funcionário, o atacante não deve conseguir entrar sem o celular dele.",
+   "o": [
+    "Criptografia",
+    "Antivírus",
+    "VPN",
+    "Senha forte e 2 etapas"
+   ],
+   "a": 3,
+   "exp": "A verificação em duas etapas exige um segundo fator além da senha."
+  },
+  {
+   "id": "r2-defesa-4",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? Os dados do prontuário passam pela internet e ninguém no caminho pode conseguir ler.",
+   "o": [
+    "Antivírus",
+    "Senha forte e 2 etapas",
+    "VPN",
+    "Criptografia"
+   ],
+   "a": 3,
+   "exp": "Criptografia embaralha a mensagem. Só quem tem a chave consegue ler."
+  },
+  {
+   "id": "r2-defesa-5",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? A gestora quer descobrir de onde vieram as 40 tentativas de login falhas da madrugada.",
+   "o": [
+    "Antivírus",
+    "Senha forte e 2 etapas",
+    "VPN",
+    "Análise de logs"
+   ],
+   "a": 3,
+   "exp": "O log registra quem, quando e de onde. Ele é a fonte do diagnóstico."
+  },
+  {
+   "id": "r2-defesa-6",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? O site da clínica precisa ficar visível na internet sem expor os computadores internos.",
+   "o": [
+    "Criptografia",
+    "Análise de logs",
+    "VPN",
+    "Firewall"
+   ],
+   "a": 3,
+   "exp": "Firewall com DMZ: o site fica em uma área isolada, e a rede interna fica atrás da segunda barreira."
+  },
+  {
+   "id": "r2-defesa-7",
+   "tema": "seguranca",
+   "d": 2,
+   "q": "Qual defesa resolve? O navegador mostra o cadeado e o endereço começa com https. O que está protegendo a conversa com o site?",
+   "o": [
+    "Antivírus",
+    "VPN",
+    "Senha forte e 2 etapas",
+    "Criptografia"
+   ],
+   "a": 3,
+   "exp": "HTTPS usa criptografia entre o seu navegador e o servidor."
+  },
+  {
+   "id": "r2-log-0",
+   "tema": "seguranca",
+   "d": 3,
+   "q": "Leia o registro do servidor da clínica. O que está acontecendo?",
+   "ctx": "03:10:01  login  admin   203.0.113.50   falha\n03:10:03  login  admin   203.0.113.50   falha\n03:10:05  login  admin   203.0.113.50   falha\n03:10:07  login  admin   203.0.113.50   falha\n03:10:09  login  admin   203.0.113.50   falha",
+   "o": [
+    "Ataque de força bruta",
+    "Funcionário esqueceu a senha",
+    "Backup automático"
+   ],
+   "a": 0,
+   "exp": "Muitas falhas seguidas, em poucos segundos, no mesmo usuário, vindas de um endereço de fora. Isso é força bruta. Ação: bloquear a origem no firewall e conferir a senha do admin."
+  },
+  {
+   "id": "r2-log-1",
+   "tema": "seguranca",
+   "d": 3,
+   "q": "Mesmo registro, outro horário. Agora o que aconteceu?",
+   "ctx": "08:02:11  login  maria   192.168.10.100  sucesso\n08:15:40  login  joao    192.168.10.101  falha\n08:15:58  login  joao    192.168.10.101  sucesso\n09:30:12  pasta  maria   192.168.10.100  abriu Pacientes",
+   "o": [
+    "Ataque de força bruta",
+    "Uso normal, com um erro de digitação",
+    "Malware na rede"
+   ],
+   "a": 1,
+   "exp": "Uma falha seguida de um sucesso, de dentro da rede e pela mesma pessoa, é digitação errada. Saber o que é normal evita alarme falso."
+  },
+  {
+   "id": "r2-log-2",
+   "tema": "seguranca",
+   "d": 3,
+   "q": "Este log é do firewall. Qual a melhor ação?",
+   "ctx": "14:00:01  entrada  198.51.100.7  porta 3389  bloqueado\n14:00:02  entrada  198.51.100.7  porta 22    bloqueado\n14:00:02  entrada  198.51.100.7  porta 445   bloqueado\n14:00:03  entrada  198.51.100.7  porta 3306  bloqueado",
+   "o": [
+    "Ignorar, tudo foi bloqueado",
+    "Bloquear o endereço de origem e seguir monitorando",
+    "Desligar o firewall para testar"
+   ],
+   "a": 1,
+   "exp": "Alguém varre várias portas em sequência, procurando uma aberta. O firewall barrou, mas vale bloquear a origem e continuar olhando o log."
+  },
+  {
+   "id": "r2-log-3",
+   "tema": "seguranca",
+   "d": 3,
+   "q": "Depois de bloquear a origem do ataque, qual é o último passo do ciclo?",
+   "ctx": "Detectar, Entender, Corrigir e depois: ?",
+   "o": [
+    "Verificar no log se o ataque parou",
+    "Apagar o log para não confundir",
+    "Encerrar o chamado e esquecer"
+   ],
+   "a": 0,
+   "exp": "Depois de corrigir, volte ao log e confirme. Nunca apague o log: ele é a prova do que aconteceu."
+  }
+ ],
+ "vf": [
+  {
+   "id": "w-fund-2",
+   "tema": "word",
+   "d": 1,
+   "q": "O Word é usado principalmente para criar planilhas.",
+   "v": false,
+   "exp": "Planilhas são domínio do Excel. O Word é voltado a textos e documentos."
+  },
+  {
+   "id": "w-fmt-9",
+   "tema": "word",
+   "d": 1,
+   "q": "O espaçamento entre linhas não influencia a legibilidade do texto.",
+   "v": false,
+   "exp": "Um bom espaçamento entre linhas facilita muito a leitura — espaço demais ou de menos atrapalha."
+  },
+  {
+   "id": "w-org-5",
+   "tema": "word",
+   "d": 2,
+   "q": "Imagens inseridas no Word não podem ser redimensionadas depois.",
+   "v": false,
+   "exp": "Você pode redimensionar, mover e reposicionar imagens a qualquer momento."
+  },
+  {
+   "id": "w-extra-1",
+   "tema": "word",
+   "d": 1,
+   "q": "Pressionar Ctrl + Z várias vezes desfaz vários passos, um de cada vez.",
+   "v": true,
+   "exp": "Cada Ctrl + Z desfaz uma ação — repita quantas vezes precisar."
+  },
+  {
+   "id": "w-extra-2",
+   "tema": "word",
+   "d": 1,
+   "q": "Copiar um texto (Ctrl + C) já remove o texto do lugar original.",
+   "v": false,
+   "exp": "Isso é o que o Recortar (Ctrl + X) faz. Copiar mantém o original intacto."
+  },
+  {
+   "id": "w-fund-13",
+   "tema": "word",
+   "d": 3,
+   "q": "O modo 'Controlar Alterações' apaga o texto original assim que uma edição é feita.",
+   "v": false,
+   "exp": "Controlar Alterações apenas marca o que mudou (com cores e riscos); o texto original só é removido de fato quando as alterações são aceitas."
+  },
+  {
+   "id": "w-org-8",
+   "tema": "word",
+   "d": 2,
+   "q": "Cabeçalhos e rodapés podem conter número de página, data e o nome do documento.",
+   "v": true,
+   "exp": "Cabeçalho e rodapé aceitam texto livre e campos automáticos como número de página, data e nome do arquivo."
+  },
+  {
+   "id": "e-form-10",
+   "tema": "excel",
+   "d": 1,
+   "q": "A função =MÁXIMO() encontra o maior valor de um intervalo.",
+   "v": true,
+   "exp": "Exato — =MÁXIMO() varre o intervalo e retorna o maior número."
+  },
+  {
+   "id": "e-graf-6",
+   "tema": "excel",
+   "d": 2,
+   "q": "Gráficos de linha são ideais para mostrar tendências ao longo do tempo.",
+   "v": true,
+   "exp": "A linha conecta pontos no tempo, deixando clara a direção da tendência (subindo/descendo)."
+  },
+  {
+   "id": "e-fund-10",
+   "tema": "excel",
+   "d": 3,
+   "q": "Ao copiar uma fórmula com referência relativa (como =A1+B1) para a célula de baixo, as referências mudam automaticamente para A2+B2.",
+   "v": true,
+   "exp": "Referências relativas se ajustam conforme a fórmula é copiada para outras células — é o comportamento padrão do Excel."
+  },
+  {
+   "id": "e-graf-8",
+   "tema": "excel",
+   "d": 2,
+   "q": "Um gráfico de pizza é uma boa escolha para comparar 15 categorias diferentes.",
+   "v": false,
+   "exp": "Com muitas fatias, o gráfico de pizza fica poluído e difícil de ler. Barras ou colunas funcionam melhor nesse caso."
+  },
+  {
+   "id": "e-cel-2",
+   "tema": "excel",
+   "d": 2,
+   "q": "É possível mesclar (unir) várias células em uma só no Excel.",
+   "v": true,
+   "exp": "A opção 'Mesclar e centralizar' combina células selecionadas em uma única célula maior — útil para títulos."
+  },
+  {
+   "id": "p-fund-8",
+   "tema": "ppt",
+   "d": 1,
+   "q": "O PowerPoint é usado principalmente para criar planilhas de cálculo.",
+   "v": false,
+   "exp": "Isso é papel do Excel. O PowerPoint é para apresentações de slides."
+  },
+  {
+   "id": "p-fund-10",
+   "tema": "ppt",
+   "d": 3,
+   "q": "É possível inserir um vídeo diretamente dentro de um slide do PowerPoint.",
+   "v": true,
+   "exp": "A guia Inserir > Vídeo permite adicionar vídeos de arquivo ou da web diretamente no slide."
+  },
+  {
+   "id": "p-des-11",
+   "tema": "ppt",
+   "d": 2,
+   "q": "Usar a mesma fonte e paleta de cores em todos os slides ajuda a passar profissionalismo.",
+   "v": true,
+   "exp": "Consistência visual (mesma fonte, cores e estilo) é um dos princípios básicos de um design profissional."
+  },
+  {
+   "id": "p-org-4",
+   "tema": "ppt",
+   "d": 2,
+   "q": "A ordem dos slides no painel lateral pode ser alterada arrastando as miniaturas.",
+   "v": true,
+   "exp": "Basta arrastar a miniatura do slide no painel à esquerda para reorganizar a sequência da apresentação."
+  },
+  {
+   "id": "p-apres-2",
+   "tema": "ppt",
+   "d": 3,
+   "q": "Pressionar Shift + F5 inicia a apresentação a partir do slide atualmente selecionado, não do primeiro.",
+   "v": true,
+   "exp": "F5 inicia do primeiro slide; Shift + F5 inicia a partir do slide em que você está editando."
+  },
+  {
+   "id": "g-vf-1",
+   "tema": "office",
+   "d": 1,
+   "q": "O Excel é utilizado principalmente para edição de textos.",
+   "v": false,
+   "exp": "O Excel é voltado a planilhas, cálculos e organização de dados."
+  },
+  {
+   "id": "g-vf-2",
+   "tema": "office",
+   "d": 1,
+   "q": "O PowerPoint é utilizado para apresentações.",
+   "v": true,
+   "exp": "Correto! Apresentações de slides são a função principal do PowerPoint."
+  },
+  {
+   "id": "g-vf-3",
+   "tema": "office",
+   "d": 1,
+   "q": "O Word é ideal para criar planilhas de cálculo.",
+   "v": false,
+   "exp": "Planilhas de cálculo são função do Excel."
+  },
+  {
+   "id": "g-vf-4",
+   "tema": "office",
+   "d": 2,
+   "q": "É possível copiar um gráfico do Excel e colar no PowerPoint.",
+   "v": true,
+   "exp": "Os programas do Office se integram — copiar e colar entre eles funciona bem."
+  },
+  {
+   "id": "g-vf-5",
+   "tema": "office",
+   "d": 1,
+   "q": "No PowerPoint, Ctrl + S é o atalho para salvar a apresentação.",
+   "v": true,
+   "exp": "Isso mesmo. Atenção: no Word e no Excel (Microsoft 365 em português), salvar é Ctrl + B."
+  },
+  {
+   "id": "g-vf-6",
+   "tema": "office",
+   "d": 1,
+   "q": "Ctrl + P é o atalho para copiar um texto.",
+   "v": false,
+   "exp": "Ctrl + P abre a impressão. Copiar é Ctrl + C."
+  },
+  {
+   "id": "g-vf-7",
+   "tema": "office",
+   "d": 2,
+   "q": "Um cabeçalho aparece apenas na primeira página de um documento.",
+   "v": false,
+   "exp": "Por padrão, o cabeçalho se repete em todas as páginas do documento."
+  },
+  {
+   "id": "g-vf-8",
+   "tema": "office",
+   "d": 1,
+   "q": "Uma apresentação de PowerPoint é formada por vários slides.",
+   "v": true,
+   "exp": "Exatamente — cada slide é uma 'página' da apresentação."
+  },
+  {
+   "id": "g-prog-13",
+   "tema": "office",
+   "d": 2,
+   "q": "O PowerPoint é a melhor opção para organizar uma lista de gastos mensais com cálculo automático de total.",
+   "v": false,
+   "exp": "Cálculos automáticos e listas de dados são tarefa do Excel, não do PowerPoint."
+  },
+  {
+   "id": "g-vf-9",
+   "tema": "office",
+   "d": 3,
+   "q": "Arquivos criados no Word, Excel e PowerPoint só podem ser abertos em computadores com Windows.",
+   "v": false,
+   "exp": "Existem versões do Office para Mac, além de apps móveis e o Office Online, que rodam em qualquer sistema com navegador."
+  },
+  {
+   "id": "g-vf-10",
+   "tema": "office",
+   "d": 3,
+   "q": "É possível copiar uma tabela do Excel e colar como imagem dentro de um slide do PowerPoint.",
+   "v": true,
+   "exp": "Colar Especial permite colar dados do Excel como imagem, texto ou objeto vinculado em outros programas do Office."
+  },
+  {
+   "id": "g-vf-11",
+   "tema": "office",
+   "d": 2,
+   "q": "Salvar um arquivo com frequência evita perder o trabalho em caso de queda de energia.",
+   "v": true,
+   "exp": "Salvar regularmente (ou ativar o salvamento automático) é a forma mais simples de proteger o trabalho contra imprevistos."
+  },
+  {
+   "id": "i-arq-11",
+   "tema": "computador",
+   "d": 1,
+   "q": "Copiar e recortar um arquivo têm exatamente o mesmo resultado.",
+   "v": false,
+   "exp": "Copiar cria uma duplicata e mantém o original. Recortar move o arquivo para outro lugar."
+  },
+  {
+   "id": "i-arq-12",
+   "tema": "computador",
+   "d": 2,
+   "q": "Duas pastas ou arquivos podem ter o mesmo nome e a mesma extensão dentro da mesma pasta.",
+   "v": false,
+   "exp": "O Windows não permite nomes repetidos no mesmo local — ele pede para substituir ou renomear."
+  },
+  {
+   "id": "i-uti-7",
+   "tema": "computador",
+   "d": 1,
+   "q": "Um antivírus desatualizado protege tão bem quanto um atualizado.",
+   "v": false,
+   "exp": "Novas ameaças surgem o tempo todo; sem atualização, o antivírus não reconhece as mais recentes."
+  },
+  {
+   "id": "i-net-2",
+   "tema": "internet",
+   "d": 1,
+   "q": "O https:// no início do endereço indica uma conexão protegida (criptografada).",
+   "v": true,
+   "exp": "O 's' vem de 'seguro': os dados trafegam criptografados entre você e o site."
+  },
+  {
+   "id": "i-net-8",
+   "tema": "internet",
+   "d": 1,
+   "q": "Todo site que aparece nos resultados de uma busca é confiável.",
+   "v": false,
+   "exp": "Qualquer pessoa pode publicar um site. É preciso avaliar quem publicou e se há outras fontes."
+  },
+  {
+   "id": "i-net-10",
+   "tema": "internet",
+   "d": 3,
+   "q": "A World Wide Web (WWW) foi criada por Tim Berners-Lee.",
+   "v": true,
+   "exp": "Berners-Lee criou a Web no início dos anos 1990, permitindo navegar entre páginas por links."
+  },
+  {
+   "id": "i-seg-4",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Compartilhar a senha com colegas facilita o trabalho e é uma boa prática.",
+   "v": false,
+   "exp": "Senha é pessoal. Sigilo no tratamento de dados e informações é uma atitude básica no trabalho."
+  },
+  {
+   "id": "i-seg-7",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Guardar a única cópia de um arquivo importante apenas no próprio computador é uma boa prática.",
+   "v": false,
+   "exp": "Se o computador quebrar ou for infectado, o arquivo se perde. Guarde cópias na nuvem ou em um HD externo."
+  },
+  {
+   "id": "i-hw-8",
+   "tema": "computador",
+   "d": 2,
+   "q": "O SSD costuma ser mais rápido que o HD tradicional.",
+   "v": true,
+   "exp": "O SSD não tem partes mecânicas, por isso lê e grava dados com mais velocidade."
+  },
+  {
+   "id": "i-hw-12",
+   "tema": "computador",
+   "d": 2,
+   "q": "Usar um programa pago sem licença (pirata) desrespeita a propriedade intelectual e é ilegal.",
+   "v": true,
+   "exp": "Licenças definem como um software pode ser usado. Uso sem licença é infração."
+  },
+  {
+   "id": "i-em-5",
+   "tema": "internet",
+   "d": 1,
+   "q": "Usar gírias como 'vc', 'blz' e emojis é adequado em um e-mail profissional.",
+   "v": false,
+   "exp": "E-mail profissional usa linguagem formal, com saudação, corpo objetivo e despedida."
+  },
+  {
+   "id": "i-em-12",
+   "tema": "internet",
+   "d": 1,
+   "q": "Configurar notificações na agenda ajuda a não esquecer compromissos.",
+   "v": true,
+   "exp": "As notificações avisam antes do evento, no horário que você definir."
+  },
+  {
+   "id": "i-nv-8",
+   "tema": "internet",
+   "d": 1,
+   "q": "No Google Docs, as alterações são salvas automaticamente.",
+   "v": true,
+   "exp": "O Google Docs salva conforme você digita, desde que haja conexão."
+  },
+  {
+   "id": "i-ab-6",
+   "tema": "word",
+   "d": 2,
+   "q": "Na ABNT, o texto do trabalho deve ser alinhado à esquerda.",
+   "v": false,
+   "exp": "O alinhamento correto é justificado."
+  },
+  {
+   "id": "i-ia-2",
+   "tema": "internet",
+   "d": 1,
+   "q": "Entregar o texto gerado pela IA, sem alterações, como se fosse seu, é plágio.",
+   "v": true,
+   "exp": "É preciso revisar, reescrever com suas palavras e informar o uso da IA."
+  },
+  {
+   "id": "i-ia-3",
+   "tema": "internet",
+   "d": 1,
+   "q": "A IA nunca inventa informações.",
+   "v": false,
+   "exp": "A IA pode inventar fatos, datas e nomes falsos. Sempre verifique se as informações são verdadeiras."
+  },
+  {
+   "id": "c5-comp-0",
+   "tema": "computador",
+   "d": 2,
+   "q": "Computador: Windows 11 de 64 bits, 8 GB de RAM, 120 GB livres. Programa: 7-Zip 64 bits. Pede Windows 10 ou 11, 64 bits. Ele instala?",
+   "v": true,
+   "exp": "O sistema é de 64 bits e atende ao requisito.",
+   "sim": "Instala",
+   "nao": "Não instala"
+  },
+  {
+   "id": "c5-comp-1",
+   "tema": "computador",
+   "d": 2,
+   "q": "Computador: Windows 10 de 32 bits, 4 GB de RAM. Programa: Programa de notas fiscais. Pede Windows 10 ou 11, 64 bits. Ele instala?",
+   "v": false,
+   "exp": "Programa de 64 bits não roda em Windows de 32 bits.",
+   "sim": "Instala",
+   "nao": "Não instala"
+  },
+  {
+   "id": "c5-comp-2",
+   "tema": "computador",
+   "d": 2,
+   "q": "Computador: Windows 11 de 64 bits, 4 GB de RAM, 15 GB livres. Programa: Editor de vídeo. Pede 16 GB de RAM e 20 GB livres. Ele instala?",
+   "v": false,
+   "exp": "Falta memória RAM e falta espaço em disco.",
+   "sim": "Instala",
+   "nao": "Não instala"
+  },
+  {
+   "id": "c5-comp-3",
+   "tema": "computador",
+   "d": 2,
+   "q": "Computador: Windows 11 de 64 bits, 8 GB de RAM. Programa: SumatraPDF 32 bits. Pede Windows 7 ou mais novo. Ele instala?",
+   "v": true,
+   "exp": "Programa de 32 bits costuma rodar em Windows de 64 bits.",
+   "sim": "Instala",
+   "nao": "Não instala"
+  },
+  {
+   "id": "c5-comp-4",
+   "tema": "computador",
+   "d": 2,
+   "q": "Computador: macOS 14, computador Apple. Programa: WinRAR para Windows (arquivo .exe). Ele instala?",
+   "v": false,
+   "exp": "Arquivo .exe é para Windows. No Mac, é preciso a versão para macOS.",
+   "sim": "Instala",
+   "nao": "Não instala"
+  },
+  {
+   "id": "c5-comp-5",
+   "tema": "computador",
+   "d": 2,
+   "q": "Computador: Ubuntu Linux 24.04. Programa: LibreOffice para Linux (pacote .deb). Ele instala?",
+   "v": true,
+   "exp": "O LibreOffice é multiplataforma e tem versão para Linux.",
+   "sim": "Instala",
+   "nao": "Não instala"
+  },
+  {
+   "id": "c5-vom-0",
+   "tema": "computador",
+   "d": 1,
+   "q": "Programa gratuito pode ser usado em qualquer empresa.",
+   "v": false,
+   "exp": "Depende da licença. Alguns são grátis só para uso pessoal."
+  },
+  {
+   "id": "c5-vom-1",
+   "tema": "computador",
+   "d": 1,
+   "q": "Apagar a pasta do programa em Arquivos de Programas é o jeito certo de desinstalar.",
+   "v": false,
+   "exp": "Sobram registros, atalhos e serviços. Desinstale por Configurações, Aplicativos."
+  },
+  {
+   "id": "c5-vom-2",
+   "tema": "computador",
+   "d": 1,
+   "q": "Software livre pode ser instalado em vários computadores sem pagar.",
+   "v": true,
+   "exp": "É uma das liberdades da licença livre."
+  },
+  {
+   "id": "c5-vom-3",
+   "tema": "computador",
+   "d": 1,
+   "q": "Programa de 64 bits funciona em Windows de 32 bits.",
+   "v": false,
+   "exp": "O sistema precisa ser de 64 bits. O contrário costuma funcionar."
+  },
+  {
+   "id": "c5-vom-4",
+   "tema": "computador",
+   "d": 1,
+   "q": "Antes de instalar vários programas, vale criar um snapshot da máquina virtual.",
+   "v": true,
+   "exp": "Se algo der errado, a VM volta ao estado anterior em segundos."
+  },
+  {
+   "id": "c5-vom-5",
+   "tema": "computador",
+   "d": 1,
+   "q": "Manter os programas atualizados ajuda na segurança do computador.",
+   "v": true,
+   "exp": "As atualizações corrigem falhas que vírus e golpes aproveitam."
+  },
+  {
+   "id": "c5-vom-6",
+   "tema": "computador",
+   "d": 1,
+   "q": "O botão Download maior e mais colorido do site é sempre o verdadeiro.",
+   "v": false,
+   "exp": "Botões grandes e piscando costumam ser propaganda. Baixe do site oficial."
+  },
+  {
+   "id": "c5-vom-7",
+   "tema": "computador",
+   "d": 1,
+   "q": "Instalação personalizada mostra o que vai ser instalado junto.",
+   "v": true,
+   "exp": "Na personalizada você vê e desmarca o que vem de carona."
+  },
+  {
+   "id": "r2-golpe-0",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? E-mail de banco-valeseguro.example: \"Sua conta será bloqueada em 2 horas. Clique aqui e confirme sua senha.\"",
+   "v": true,
+   "exp": "Urgência, ameaça e pedido de senha. Banco de verdade não pede senha por e-mail.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-golpe-1",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? Mensagem de WhatsApp de número desconhecido: \"Oi, mãe, troquei de celular. Faz um Pix de 800 reais para esta conta?\"",
+   "v": true,
+   "exp": "Golpe do falso parente. Ligue para o número antigo antes de qualquer Pix.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-golpe-2",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? Aviso do seu navegador, aberto por você ao digitar o endereço do banco, pedindo para atualizar o navegador pela loja oficial.",
+   "v": false,
+   "exp": "Você iniciou o acesso e a atualização vem do canal oficial. Sem pressa nem ameaça.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-golpe-3",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? E-mail: \"Você ganhou um iPhone! Baixe o arquivo premio.exe para receber.\"",
+   "v": true,
+   "exp": "Prêmio que você não pediu, mais um arquivo executável. Isso é isca para instalar malware.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-golpe-4",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? A TI da clínica avisa no mural e pessoalmente que a rede ficará fora do ar sábado, das 8h às 10h, para manutenção.",
+   "v": false,
+   "exp": "Vem de canal conhecido, avisa com antecedência e não pede dados nem cliques.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-golpe-5",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? SMS: \"Correios: sua encomenda está retida. Pague a taxa de 12 reais em correios-entrega.example.\"",
+   "v": true,
+   "exp": "Endereço estranho, taxa inesperada e pressa. Confira sempre no site oficial digitado por você.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-golpe-6",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? E-mail do \"suporte\" pedindo que você instale um programa de acesso remoto e informe o código que aparece na tela.",
+   "v": true,
+   "exp": "Quem tem o código controla o seu computador. Suporte verdadeiro não liga nem escreve sem você ter aberto chamado.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-golpe-7",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "É golpe? Notificação do aplicativo do banco, que você já usa, avisando que um novo aparelho entrou na sua conta, com botão \"não fui eu\" dentro do próprio app.",
+   "v": false,
+   "exp": "Veio de dentro do aplicativo oficial. O cuidado é abrir o app sozinho, sem clicar em links de e-mail.",
+   "sim": "É golpe",
+   "nao": "É legítimo"
+  },
+  {
+   "id": "r2-vom-0",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Quem tem antivírus instalado não precisa mais se preocupar com golpes.",
+   "v": false,
+   "exp": "Antivírus não impede você de entregar sua senha em um site falso. Atenção continua sendo a primeira defesa."
+  },
+  {
+   "id": "r2-vom-1",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "O firewall bloqueia o que não foi permitido por uma regra.",
+   "v": true,
+   "exp": "A regra padrão é bloquear. Só passa o que uma regra autoriza."
+  },
+  {
+   "id": "r2-vom-2",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Se o e-mail veio de um nome conhecido, é seguro clicar no link.",
+   "v": false,
+   "exp": "O nome pode ser falsificado. Confira o endereço real e desconfie de pressa e ameaças."
+  },
+  {
+   "id": "r2-vom-3",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Uma senha longa e fácil de lembrar, como uma frase, pode ser mais forte que uma curta cheia de símbolos.",
+   "v": true,
+   "exp": "O tamanho multiplica as combinações. Frases de várias palavras são fortes e fáceis de lembrar."
+  },
+  {
+   "id": "r2-vom-4",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Usar a mesma senha em vários sites é seguro se ela for forte.",
+   "v": false,
+   "exp": "Se um site vazar, os atacantes testam a mesma senha nos outros. Cada serviço precisa da sua."
+  },
+  {
+   "id": "r2-vom-5",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "O cadeado do navegador garante que o site é confiável e honesto.",
+   "v": false,
+   "exp": "O cadeado só garante que a conversa está criptografada. Sites falsos também podem ter cadeado."
+  },
+  {
+   "id": "r2-vom-6",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "O ransomware é combatido principalmente com backup atualizado e guardado fora do computador.",
+   "v": true,
+   "exp": "Com backup, não é preciso pagar o resgate. O backup precisa estar isolado para não ser criptografado junto."
+  },
+  {
+   "id": "r2-vom-7",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "A DMZ é onde ficam os servidores que precisam ser acessados de fora, separados da rede interna.",
+   "v": true,
+   "exp": "Se o servidor da DMZ for invadido, a rede interna ainda tem outra barreira."
+  },
+  {
+   "id": "r2-vom-8",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Os logs servem apenas para gastar espaço em disco.",
+   "v": false,
+   "exp": "Logs registram o que aconteceu na rede e são a base para detectar e corrigir falhas."
+  },
+  {
+   "id": "r2-vom-9",
+   "tema": "seguranca",
+   "d": 1,
+   "q": "Uma VPN deixa o acesso remoto mais seguro porque cria um túnel criptografado.",
+   "v": true,
+   "exp": "Quem está no meio do caminho vê só dados embaralhados."
+  }
+ ],
+ "ordem": [
+  {
+   "id": "w-org-6",
+   "tema": "word",
+   "d": 2,
+   "t": "Organize as partes de um trabalho escolar na ordem correta.",
+   "items": [
+    "Título",
+    "Introdução",
+    "Imagem",
+    "Texto",
+    "Conclusão"
+   ],
+   "exp": "Um trabalho bem organizado apresenta o tema, contextualiza, ilustra, desenvolve e conclui."
+  },
+  {
+   "id": "e-extra-1",
+   "tema": "excel",
+   "d": 2,
+   "t": "Organize os passos para criar um gráfico a partir de uma tabela.",
+   "items": [
+    "Selecionar os dados da tabela",
+    "Abrir a guia Inserir",
+    "Escolher o tipo de gráfico",
+    "Ajustar título e cores"
+   ],
+   "exp": "Primeiro selecionamos os dados, depois inserimos o gráfico e por fim ajustamos a aparência."
+  },
+  {
+   "id": "p-org-1",
+   "tema": "ppt",
+   "d": 2,
+   "t": "Monte um slide organizado: coloque os elementos na ordem de leitura, do mais para o menos importante.",
+   "items": [
+    "Título",
+    "Texto",
+    "Imagem",
+    "Ícone",
+    "Rodapé"
+   ],
+   "exp": "O título chama atenção primeiro; o rodapé é a informação mais discreta do slide."
+  },
+  {
+   "id": "p-org-2",
+   "tema": "ppt",
+   "d": 1,
+   "t": "Organize a sequência ideal de uma apresentação, do início ao fim.",
+   "items": [
+    "Boas-vindas",
+    "Introdução ao tema",
+    "Desenvolvimento com dados",
+    "Conclusão",
+    "Agradecimento"
+   ],
+   "exp": "Toda boa apresentação tem começo, meio e fim — como uma história."
+  },
+  {
+   "id": "i-arq-16",
+   "tema": "computador",
+   "d": 2,
+   "t": "Coloque em ordem os passos para guardar um arquivo em uma pasta nova:",
+   "items": [
+    "Abrir o Explorador de Arquivos",
+    "Clicar com o botão direito e escolher Novo > Pasta",
+    "Dar um nome claro à pasta",
+    "Arrastar o arquivo para dentro da pasta"
+   ],
+   "exp": "Primeiro se cria a pasta e se dá um nome claro; só então o arquivo é movido para ela."
+  },
+  {
+   "id": "i-em-14",
+   "tema": "internet",
+   "d": 2,
+   "t": "Coloque em ordem os passos para enviar um e-mail profissional:",
+   "items": [
+    "Abrir o e-mail no navegador",
+    "Clicar em Novo e-mail",
+    "Preencher o destinatário e o assunto",
+    "Escrever o texto e revisar",
+    "Clicar em Enviar"
+   ],
+   "exp": "Revisar o texto antes de enviar evita erros e mensagens fora do tom profissional."
+  },
+  {
+   "id": "c5-desinstalar",
+   "tema": "computador",
+   "d": 2,
+   "t": "Desinstalar um programa no Windows 11: coloque os passos em ordem",
+   "items": [
+    "Abrir o menu Iniciar e entrar em Configurações",
+    "Clicar em Aplicativos",
+    "Clicar em Aplicativos instalados",
+    "Achar o programa na lista",
+    "Clicar nos três pontinhos ao lado dele",
+    "Clicar em Desinstalar e seguir o desinstalador",
+    "Conferir no menu Iniciar se o programa sumiu"
+   ],
+   "exp": "Desinstale pelo caminho do sistema. Apagar a pasta deixa atalhos e registros para trás."
+  }
+ ]
+}

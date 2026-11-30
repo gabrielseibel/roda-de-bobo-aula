@@ -1,0 +1,57 @@
+# Publica a pasta public/ no GitHub Pages. O jogo em tempo real continua no Render:
+# o config.js publicado aponta para o servidor (variável RODA_SERVIDOR do repositório,
+# em Settings → Secrets and variables → Actions → Variables).
+name: GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Monta o site
+        env:
+          RODA_SERVIDOR: ${{ vars.RODA_SERVIDOR || 'https://roda-de-bobo-aula.onrender.com' }}
+        run: |
+          cp -r public _site
+          printf "window.RODA_CONFIG = { servidor: '%s' };\n" "$RODA_SERVIDOR" > _site/config.js
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
